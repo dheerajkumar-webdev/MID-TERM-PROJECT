@@ -1,6 +1,6 @@
 /* ServiceHub — motion helpers (visual only; never changes data or text content). */
 (function () {
-  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce = false; // animations always on
   const body = () => document.body;
 
   /* 1) stagger index for scroll-reveal cards */
@@ -91,8 +91,22 @@
     });
   }
 
+  /* the logo svg is inserted several times with the same gradient id — make each one unique */
+  function dedupeSvgIds() {
+    const seen = {};
+    document.querySelectorAll('svg [id]').forEach((el) => {
+      const id = el.id;
+      if (!seen[id]) { seen[id] = 1; return; }
+      const nid = id + '-' + (++seen[id]); const svg = el.closest('svg');
+      el.id = nid;
+      svg.querySelectorAll('[fill],[stroke]').forEach((n) => {
+        ['fill', 'stroke'].forEach((a) => { if (n.getAttribute(a) === `url(#${id})`) n.setAttribute(a, `url(#${nid})`); });
+      });
+    });
+  }
+
   function scan() {
-    stagger(); wave(); initSidebar();
+    dedupeSvgIds(); stagger(); wave(); initSidebar();
     document.querySelectorAll('.stat-card b').forEach(countStat);
   }
 

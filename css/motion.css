@@ -212,12 +212,6 @@ body.page-leave { opacity: 0; filter: blur(8px); transform: scale(.985); pointer
 .dot-count, .sb-badge { animation: mPop .5s var(--ease-spring) .4s backwards; }
 
 /* ---------- 5. REDUCED MOTION ------------------------------------------- */
-@media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; filter: none; }
-  #preloader.is-leaving { animation-duration: .01ms !important; }
-  .pl-dot { display: none; }
-  body.page-leave { opacity: 1; filter: none; transform: none; }
-}
 
 /* =========================================================================
    v2 — video-style motion: logo draw, glowing reveal ring, diagonal card wave,
@@ -289,10 +283,6 @@ body.page-leave { opacity: 0; filter: blur(8px); transform: scale(.985); pointer
 .sb-tip.show { opacity: 1; transform: translate(0, -50%) scale(1); }
 .sb-tip::before { content: ""; position: absolute; left: -4px; top: 50%; width: 10px; height: 10px; background: inherit; border-radius: 3px; transform: translateY(-50%) rotate(45deg); }
 
-@media (prefers-reduced-motion: reduce) {
-  .dash, .sidebar, .sb-ind { transition: none !important; }
-  .pl-ring { display: none; }
-}
 
 /* =========================================================================
    v3 — phone / tablet drawer can shrink to an icon rail too
@@ -391,3 +381,55 @@ body:has(.sidebar), .dash-main { background: var(--page-grad) fixed; }
 .welcome .seg-btn.active { background: #fff; color: var(--forest-2); }
 .welcome .btn-white { background: var(--peach); color: #2b1608; border-color: var(--peach); }
 .welcome .btn-ghost-light { background: rgba(255, 255, 255, .10); color: #fff; border: 1.5px solid rgba(255, 255, 255, .22); }
+
+/* FIX: name-search suggestions were cut off by the hero's overflow:hidden.
+   While the suggestion box is open, let it hang below the hero. */
+.page-hero:has(.suggest-box:not([hidden])), .hero:has(.suggest-box:not([hidden])), .section:has(.suggest-box:not([hidden])) { overflow: visible; }
+.page-hero:has(.suggest-box:not([hidden])) { z-index: 5; }
+.suggest-box { z-index: 60; }
+
+/* =========================================================================
+   v5.1 bug fixes
+   ========================================================================= */
+/* auth card: cover gradients + sign-up side use the green theme */
+.ax-cover-in { background: linear-gradient(165deg, #041c1c, #17695f); }
+.ax-cover-in::after { background: linear-gradient(165deg, #1f8f80, #86dcc8); }
+.ax-btn { color: #fff; box-shadow: 0 10px 22px rgba(23, 117, 106, .3); }
+
+/* hero search box stays crisp white (it turned grey over the dark hero) */
+.page-hero .input, .page-hero input, .hero .input { background-color: #fff; }
+
+/* review summary: the small number inside the stars was inheriting the 3rem size */
+.rv-score .stars b { font-size: .95rem; line-height: 1.2; display: inline; margin-left: 6px; }
+
+/* dashboard tables: dates on one line + a little tighter so the Actions column is
+   visible on 1280px laptops instead of hiding behind a sideways scroll */
+@media (min-width: 761px) {
+  .table th, .table td { padding-left: 10px; padding-right: 10px; }
+  .table td[data-l="Date"], .table td[data-l="Registered"] { white-space: nowrap; }
+  .table .trunc { max-width: 150px; }
+  td.actions .btn { margin-left: 4px; }
+  .table td[data-l="Approval"] .badge { white-space: normal; }
+  .table td[data-l="Email"] { word-break: break-word; max-width: 200px; }
+}
+
+/* ===== v7: mobile / small-screen fixes ===== */
+/* dashboard content panel now fills the screen (no gradient seam under short pages) */
+.dash-content { flex: 1 1 auto; }
+/* hero search rows wrap instead of squeezing the input to nothing */
+@media (max-width: 600px) {
+  .mk-search { flex-wrap: wrap; }
+  .mk-search .search-box, .mk-search .select { flex: 1 1 100%; min-width: 0; }
+  .mk-search .btn { flex: 1 1 auto; }
+  .page-hero .mk-search .select { width: 100%; }
+  /* category tabs: both fit on one line */
+  .tabs .tab { flex: 1 1 0; white-space: normal; text-align: center; font-size: .85rem; padding-left: 8px; padding-right: 8px; }
+  /* provider-register stepper: label stays inside the screen */
+  .stepper li:first-child.current span { left: 0; transform: none; }
+  .stepper li:last-child.current span { right: 0; left: auto; transform: none; }
+}
+@media (max-width: 600px) {
+  .notif { flex-wrap: wrap; }
+  .n-body { flex: 1 1 calc(100% - 60px); }
+  .n-act { flex: 1 1 100%; justify-content: flex-end; }
+}

@@ -65,7 +65,7 @@
       document.title = `${it.label} — ServiceHub`;
       open(false);
       const my = ++renderToken;
-      if (content.firstElementChild && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      if (content.firstElementChild) {
         content.classList.add('is-out'); await new Promise((r) => setTimeout(r, 230));
         if (my !== renderToken) return;
         content.classList.remove('is-out');
