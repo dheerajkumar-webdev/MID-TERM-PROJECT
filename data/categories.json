@@ -1,0 +1,162 @@
+[
+  {
+    "id": "plumbing",
+    "name": "Plumbing",
+    "type": "local",
+    "icon": "wrench",
+    "description": "Leak repairs, fittings, drainage and water tanks",
+    "hue": 215
+  },
+  {
+    "id": "electrician",
+    "name": "Electrician",
+    "type": "local",
+    "icon": "bolt",
+    "description": "Wiring, switchboards, UPS and fixture installation",
+    "hue": 45
+  },
+  {
+    "id": "ac-repair",
+    "name": "AC Repair",
+    "type": "local",
+    "icon": "snow",
+    "description": "AC servicing, gas refilling and installation",
+    "hue": 195
+  },
+  {
+    "id": "cleaning",
+    "name": "Home Cleaning",
+    "type": "local",
+    "icon": "sparkle",
+    "description": "Deep cleaning, sofa, carpet and move-in cleaning",
+    "hue": 165
+  },
+  {
+    "id": "carpentry",
+    "name": "Carpentry",
+    "type": "local",
+    "icon": "hammer",
+    "description": "Furniture repair, doors, cabinets and woodwork",
+    "hue": 28
+  },
+  {
+    "id": "painting",
+    "name": "Painting",
+    "type": "local",
+    "icon": "roller",
+    "description": "Interior, exterior and texture painting",
+    "hue": 330
+  },
+  {
+    "id": "appliance",
+    "name": "Appliance Repair",
+    "type": "local",
+    "icon": "washer",
+    "description": "Washing machines, fridges, ovens and more",
+    "hue": 250
+  },
+  {
+    "id": "maintenance",
+    "name": "Home Maintenance",
+    "type": "local",
+    "icon": "home",
+    "description": "Handyman jobs, fixes and seasonal upkeep",
+    "hue": 270
+  },
+  {
+    "id": "pest-control",
+    "name": "Pest Control",
+    "type": "local",
+    "icon": "shield",
+    "description": "Termite, cockroach and mosquito treatment",
+    "hue": 140
+  },
+  {
+    "id": "gardening",
+    "name": "Gardening",
+    "type": "local",
+    "icon": "leaf",
+    "description": "Lawn care, planting and garden design",
+    "hue": 120
+  },
+  {
+    "id": "video-editing",
+    "name": "Video Editing",
+    "type": "digital",
+    "icon": "film",
+    "description": "YouTube, reels, ads and wedding films",
+    "hue": 280
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "type": "digital",
+    "icon": "camera",
+    "description": "Product, event and portrait photography",
+    "hue": 20
+  },
+  {
+    "id": "photo-editing",
+    "name": "Photo Editing",
+    "type": "digital",
+    "icon": "image",
+    "description": "Retouching, background removal, enhancement",
+    "hue": 190
+  },
+  {
+    "id": "graphic-design",
+    "name": "Graphic Designing",
+    "type": "digital",
+    "icon": "pen",
+    "description": "Social posts, flyers, brochures and branding",
+    "hue": 300
+  },
+  {
+    "id": "logo-design",
+    "name": "Logo Designing",
+    "type": "digital",
+    "icon": "hexagon",
+    "description": "Logos, brand marks and identity refreshes",
+    "hue": 255
+  },
+  {
+    "id": "content-writing",
+    "name": "Content Writing",
+    "type": "digital",
+    "icon": "edit",
+    "description": "Blogs, website copy and product descriptions",
+    "hue": 160
+  },
+  {
+    "id": "ebook",
+    "name": "Ebook Creation",
+    "type": "digital",
+    "icon": "book",
+    "description": "Ebook writing, formatting and KDP covers",
+    "hue": 35
+  },
+  {
+    "id": "web-dev",
+    "name": "Web Development",
+    "type": "digital",
+    "icon": "code",
+    "description": "Business websites, landing pages and fixes",
+    "hue": 230
+  },
+  {
+    "id": "digital-marketing",
+    "name": "Digital Marketing",
+    "type": "digital",
+    "icon": "megaphone",
+    "description": "Ads, SEO and social media growth",
+    "hue": 345
+  },
+  {
+    "id": "ui-ux",
+    "name": "UI/UX Design",
+    "type": "digital",
+    "icon": "layout",
+    "description": "App and website interface design",
+    "hue": 265
+  }
+]

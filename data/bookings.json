@@ -1,0 +1,2946 @@
+[
+  {
+    "id": "bkg_001",
+    "type": "local",
+    "listingId": "svc_001",
+    "listingTitle": "Bathroom Fittings Installation",
+    "providerId": "usr_013",
+    "customerId": "usr_001",
+    "status": "completed",
+    "createdAt": "2026-10-19T12:00:00",
+    "updatedAt": "2026-10-22T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4000,
+    "date": "2026-10-22",
+    "time": "09:00",
+    "address": "House 90, Street 14, Gulberg, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-19T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-19T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-22T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-22T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_002",
+    "type": "local",
+    "listingId": "svc_002",
+    "listingTitle": "Water Seepage Treatment",
+    "providerId": "usr_013",
+    "customerId": "usr_001",
+    "status": "confirmed",
+    "createdAt": "2026-11-30T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "Second floor apartment.",
+    "price": 4000,
+    "date": "2026-12-04",
+    "time": "12:00",
+    "address": "House 197, Street 27, Johar Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-30T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-30T14:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_003",
+    "type": "local",
+    "listingId": "svc_007",
+    "listingTitle": "Full Home Deep Cleaning",
+    "providerId": "usr_016",
+    "customerId": "usr_001",
+    "status": "completed",
+    "createdAt": "2026-11-18T12:00:00",
+    "updatedAt": "2026-11-19T15:00:00",
+    "notes": "",
+    "price": 13300,
+    "date": "2026-11-19",
+    "time": "09:00",
+    "address": "House 181, Street 16, DHA, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-18T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-18T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-19T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-19T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_004",
+    "type": "local",
+    "listingId": "svc_021",
+    "listingTitle": "UPS & Inverter Installation",
+    "providerId": "usr_023",
+    "customerId": "usr_001",
+    "status": "pending",
+    "createdAt": "2026-12-02T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "Second floor apartment.",
+    "price": 4400,
+    "date": "2026-12-07",
+    "time": "14:00",
+    "address": "House 50, Street 11, Johar Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-02T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_005",
+    "type": "local",
+    "listingId": "svc_027",
+    "listingTitle": "Exterior Weather-Shield Painting",
+    "providerId": "usr_026",
+    "customerId": "usr_001",
+    "status": "cancelled",
+    "createdAt": "2026-10-01T12:00:00",
+    "updatedAt": "2026-10-02T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 6400,
+    "date": "2026-10-02",
+    "time": "18:00",
+    "address": "House 106, Street 8, Model Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-01T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-10-01T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_006",
+    "type": "digital",
+    "listingId": "skl_001",
+    "listingTitle": "Brand Identity Kit",
+    "providerId": "usr_027",
+    "customerId": "usr_001",
+    "status": "completed",
+    "createdAt": "2026-11-01T12:00:00",
+    "updatedAt": "2026-11-01T15:00:00",
+    "notes": "",
+    "price": 12000,
+    "date": "2026-11-01",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-11-05",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-01T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-01T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-01T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-01T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_007",
+    "type": "digital",
+    "listingId": "skl_007",
+    "listingTitle": "Responsive Business Website",
+    "providerId": "usr_030",
+    "customerId": "usr_001",
+    "status": "in-progress",
+    "createdAt": "2026-11-28T12:00:00",
+    "updatedAt": "2026-11-28T15:00:00",
+    "notes": "",
+    "price": 56000,
+    "date": "2026-11-28",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-12-06",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-28T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_008",
+    "type": "digital",
+    "listingId": "skl_003",
+    "listingTitle": "YouTube Video Editing",
+    "providerId": "usr_028",
+    "customerId": "usr_001",
+    "status": "pending",
+    "createdAt": "2026-11-30T12:00:00",
+    "updatedAt": "2026-11-30T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-11-30",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-12-02",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-30T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_009",
+    "type": "local",
+    "listingId": "svc_001",
+    "listingTitle": "Bathroom Fittings Installation",
+    "providerId": "usr_013",
+    "customerId": "usr_004",
+    "status": "pending",
+    "createdAt": "2026-12-01T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "",
+    "price": 4000,
+    "date": "2026-12-02",
+    "time": "09:00",
+    "address": "House 66, Street 7, Gulberg, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-01T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_010",
+    "type": "local",
+    "listingId": "svc_002",
+    "listingTitle": "Water Seepage Treatment",
+    "providerId": "usr_013",
+    "customerId": "usr_011",
+    "status": "in-progress",
+    "createdAt": "2026-11-28T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "",
+    "price": 4000,
+    "date": "2026-12-01",
+    "time": "12:00",
+    "address": "House 86, Street 20, Gulberg, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-12-01T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_011",
+    "type": "digital",
+    "listingId": "skl_002",
+    "listingTitle": "Mascot Logo Design",
+    "providerId": "usr_027",
+    "customerId": "usr_002",
+    "status": "pending",
+    "createdAt": "2026-11-29T12:00:00",
+    "updatedAt": "2026-11-29T15:00:00",
+    "notes": "",
+    "price": 17000,
+    "date": "2026-11-29",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-12-08",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-29T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_012",
+    "type": "digital",
+    "listingId": "skl_001",
+    "listingTitle": "Brand Identity Kit",
+    "providerId": "usr_027",
+    "customerId": "usr_003",
+    "status": "in-progress",
+    "createdAt": "2026-11-25T12:00:00",
+    "updatedAt": "2026-11-25T15:00:00",
+    "notes": "",
+    "price": 12000,
+    "date": "2026-11-25",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-11-29",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-25T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-25T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-25T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_013",
+    "type": "digital",
+    "listingId": "skl_021",
+    "listingTitle": "Professional Headshots",
+    "providerId": "usr_037",
+    "customerId": "usr_003",
+    "status": "pending",
+    "createdAt": "2026-11-30T12:00:00",
+    "updatedAt": "2026-11-30T15:00:00",
+    "notes": "",
+    "price": 19000,
+    "date": "2026-11-30",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-12-06",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-30T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_014",
+    "type": "local",
+    "listingId": "svc_029",
+    "listingTitle": "Seasonal Home Maintenance Check",
+    "providerId": "usr_037",
+    "customerId": "usr_010",
+    "status": "confirmed",
+    "createdAt": "2026-12-02T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "Please call before arriving.",
+    "price": 3000,
+    "date": "2026-12-03",
+    "time": "18:00",
+    "address": "House 194, Street 20, F-7, Islamabad",
+    "city": "Islamabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-02T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-12-02T14:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_015",
+    "type": "local",
+    "listingId": "svc_010",
+    "listingTitle": "Custom Kitchen Cabinets",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "completed",
+    "createdAt": "2026-09-16T12:00:00",
+    "updatedAt": "2026-09-20T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 5400,
+    "date": "2026-09-20",
+    "time": "14:00",
+    "address": "House 34, Street 30, Bahria Town, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-16T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-16T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-20T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-20T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_016",
+    "type": "digital",
+    "listingId": "skl_010",
+    "listingTitle": "Portrait Retouching",
+    "providerId": "usr_031",
+    "customerId": "usr_002",
+    "status": "pending",
+    "createdAt": "2026-12-08T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "",
+    "price": 10500,
+    "date": "2026-12-08",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-12-15",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-08T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_017",
+    "type": "digital",
+    "listingId": "skl_015",
+    "listingTitle": "Real Estate Photo Enhancement",
+    "providerId": "usr_034",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-09-14T12:00:00",
+    "updatedAt": "2026-09-14T15:00:00",
+    "notes": "",
+    "price": 10500,
+    "date": "2026-09-14",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-09-22",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-14T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-14T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-14T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-14T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_018",
+    "type": "local",
+    "listingId": "svc_006",
+    "listingTitle": "AC Gas Refilling",
+    "providerId": "usr_015",
+    "customerId": "usr_010",
+    "status": "completed",
+    "createdAt": "2026-09-25T12:00:00",
+    "updatedAt": "2026-09-26T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4800,
+    "date": "2026-09-26",
+    "time": "14:00",
+    "address": "House 142, Street 18, G-11, Islamabad",
+    "city": "Islamabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-25T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-25T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-26T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-26T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_019",
+    "type": "digital",
+    "listingId": "skl_003",
+    "listingTitle": "YouTube Video Editing",
+    "providerId": "usr_028",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-08-20T12:00:00",
+    "updatedAt": "2026-08-20T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-08-20",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-08-22",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-20T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-20T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-20T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-20T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_020",
+    "type": "local",
+    "listingId": "svc_016",
+    "listingTitle": "Water Tank Cleaning & Repair",
+    "providerId": "usr_020",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-07-24T12:00:00",
+    "updatedAt": "2026-07-28T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 1800,
+    "date": "2026-07-28",
+    "time": "14:00",
+    "address": "House 159, Street 29, Bosan Road, Multan",
+    "city": "Multan",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_021",
+    "type": "digital",
+    "listingId": "skl_022",
+    "listingTitle": "Wedding Highlight Film Editing",
+    "providerId": "usr_037",
+    "customerId": "usr_010",
+    "status": "completed",
+    "createdAt": "2026-07-15T12:00:00",
+    "updatedAt": "2026-07-15T15:00:00",
+    "notes": "",
+    "price": 15000,
+    "date": "2026-07-15",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-07-19",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-15T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-15T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-15T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-15T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_022",
+    "type": "digital",
+    "listingId": "skl_012",
+    "listingTitle": "Monthly Social Media Management",
+    "providerId": "usr_032",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-08-18T12:00:00",
+    "updatedAt": "2026-08-18T15:00:00",
+    "notes": "",
+    "price": 22500,
+    "date": "2026-08-18",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-08-21",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-18T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-18T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-18T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-18T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_023",
+    "type": "local",
+    "listingId": "svc_010",
+    "listingTitle": "Custom Kitchen Cabinets",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "completed",
+    "createdAt": "2026-11-08T12:00:00",
+    "updatedAt": "2026-11-09T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 5400,
+    "date": "2026-11-09",
+    "time": "14:00",
+    "address": "House 65, Street 8, Satellite Town, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-08T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-08T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-09T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-09T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_024",
+    "type": "digital",
+    "listingId": "skl_002",
+    "listingTitle": "Mascot Logo Design",
+    "providerId": "usr_027",
+    "customerId": "usr_003",
+    "status": "completed",
+    "createdAt": "2026-07-10T12:00:00",
+    "updatedAt": "2026-07-10T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-07-10",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-07-14",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-10T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-10T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-10T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-10T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_025",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-06-21T12:00:00",
+    "updatedAt": "2026-06-26T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 3500,
+    "date": "2026-06-26",
+    "time": "10:30",
+    "address": "House 239, Street 3, D Ground, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-21T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-21T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-26T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-26T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_026",
+    "type": "digital",
+    "listingId": "skl_022",
+    "listingTitle": "Wedding Highlight Film Editing",
+    "providerId": "usr_037",
+    "customerId": "usr_009",
+    "status": "completed",
+    "createdAt": "2026-06-15T12:00:00",
+    "updatedAt": "2026-06-15T15:00:00",
+    "notes": "",
+    "price": 26000,
+    "date": "2026-06-15",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-06-22",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-15T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-15T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_027",
+    "type": "local",
+    "listingId": "svc_009",
+    "listingTitle": "Furniture Repair & Polish",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "cancelled",
+    "createdAt": "2026-08-04T12:00:00",
+    "updatedAt": "2026-08-05T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 7600,
+    "date": "2026-08-05",
+    "time": "16:00",
+    "address": "House 188, Street 21, Saddar, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-04T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-08-04T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_028",
+    "type": "local",
+    "listingId": "svc_014",
+    "listingTitle": "Washing Machine Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-06-29T12:00:00",
+    "updatedAt": "2026-07-03T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 4000,
+    "date": "2026-07-03",
+    "time": "16:00",
+    "address": "House 124, Street 3, D Ground, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-29T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-29T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-03T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-03T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_029",
+    "type": "digital",
+    "listingId": "skl_005",
+    "listingTitle": "Product Descriptions",
+    "providerId": "usr_029",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-11-24T12:00:00",
+    "updatedAt": "2026-11-24T15:00:00",
+    "notes": "",
+    "price": 16000,
+    "date": "2026-11-24",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-12-01",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-24T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-24T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_030",
+    "type": "digital",
+    "listingId": "skl_014",
+    "listingTitle": "Website Copywriting",
+    "providerId": "usr_033",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-08-25T12:00:00",
+    "updatedAt": "2026-08-25T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-08-25",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-08-30",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-25T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-25T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-25T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-25T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_031",
+    "type": "digital",
+    "listingId": "skl_012",
+    "listingTitle": "Monthly Social Media Management",
+    "providerId": "usr_032",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-09-28T12:00:00",
+    "updatedAt": "2026-09-28T15:00:00",
+    "notes": "",
+    "price": 45000,
+    "date": "2026-09-28",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-10-03",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_032",
+    "type": "digital",
+    "listingId": "skl_007",
+    "listingTitle": "Responsive Business Website",
+    "providerId": "usr_030",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-06-15T12:00:00",
+    "updatedAt": "2026-06-15T15:00:00",
+    "notes": "",
+    "price": 16000,
+    "date": "2026-06-15",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-06-18",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-15T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-15T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_033",
+    "type": "digital",
+    "listingId": "skl_013",
+    "listingTitle": "KDP Ebook Cover & Interior",
+    "providerId": "usr_033",
+    "customerId": "usr_003",
+    "status": "cancelled",
+    "createdAt": "2026-11-08T12:00:00",
+    "updatedAt": "2026-11-08T15:00:00",
+    "notes": "",
+    "price": 21500,
+    "date": "2026-11-08",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-11-13",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-08T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-11-08T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_034",
+    "type": "local",
+    "listingId": "svc_027",
+    "listingTitle": "Exterior Weather-Shield Painting",
+    "providerId": "usr_026",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-07-03T12:00:00",
+    "updatedAt": "2026-07-06T15:00:00",
+    "notes": "",
+    "price": 6400,
+    "date": "2026-07-06",
+    "time": "18:00",
+    "address": "House 130, Street 6, DHA, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-03T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-03T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-06T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-06T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_035",
+    "type": "local",
+    "listingId": "svc_004",
+    "listingTitle": "Switchboard & Light Fixture Repair",
+    "providerId": "usr_014",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-07-09T12:00:00",
+    "updatedAt": "2026-07-11T15:00:00",
+    "notes": "Second floor apartment.",
+    "price": 3000,
+    "date": "2026-07-11",
+    "time": "12:00",
+    "address": "House 33, Street 27, DHA, Karachi",
+    "city": "Karachi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-09T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-09T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-11T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-11T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_036",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "cancelled",
+    "createdAt": "2026-07-01T12:00:00",
+    "updatedAt": "2026-07-06T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 3500,
+    "date": "2026-07-06",
+    "time": "18:00",
+    "address": "House 212, Street 29, Peoples Colony, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-01T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-07-01T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_037",
+    "type": "local",
+    "listingId": "svc_027",
+    "listingTitle": "Exterior Weather-Shield Painting",
+    "providerId": "usr_026",
+    "customerId": "usr_011",
+    "status": "completed",
+    "createdAt": "2026-10-11T12:00:00",
+    "updatedAt": "2026-10-13T15:00:00",
+    "notes": "Second floor apartment.",
+    "price": 6400,
+    "date": "2026-10-13",
+    "time": "09:00",
+    "address": "House 103, Street 17, DHA, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-11T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-11T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-13T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-13T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_038",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "cancelled",
+    "createdAt": "2026-06-23T12:00:00",
+    "updatedAt": "2026-06-24T15:00:00",
+    "notes": "Second floor apartment.",
+    "price": 3500,
+    "date": "2026-06-24",
+    "time": "18:00",
+    "address": "House 215, Street 11, Peoples Colony, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-23T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-06-23T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_039",
+    "type": "local",
+    "listingId": "svc_025",
+    "listingTitle": "Lawn Mowing & Trimming",
+    "providerId": "usr_025",
+    "customerId": "usr_011",
+    "status": "completed",
+    "createdAt": "2026-08-28T12:00:00",
+    "updatedAt": "2026-08-31T15:00:00",
+    "notes": "",
+    "price": 2600,
+    "date": "2026-08-31",
+    "time": "16:00",
+    "address": "House 64, Street 14, E-11, Islamabad",
+    "city": "Islamabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-31T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-31T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_040",
+    "type": "local",
+    "listingId": "svc_017",
+    "listingTitle": "Cockroach & Ant Control",
+    "providerId": "usr_021",
+    "customerId": "usr_009",
+    "status": "cancelled",
+    "createdAt": "2026-11-15T12:00:00",
+    "updatedAt": "2026-11-19T15:00:00",
+    "notes": "Second floor apartment.",
+    "price": 4000,
+    "date": "2026-11-19",
+    "time": "10:30",
+    "address": "House 115, Street 25, Saddar, Peshawar",
+    "city": "Peshawar",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-15T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-11-15T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_041",
+    "type": "digital",
+    "listingId": "skl_013",
+    "listingTitle": "KDP Ebook Cover & Interior",
+    "providerId": "usr_033",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-07-11T12:00:00",
+    "updatedAt": "2026-07-11T15:00:00",
+    "notes": "",
+    "price": 21500,
+    "date": "2026-07-11",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-07-16",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-11T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-11T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-11T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-11T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_042",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-06-23T12:00:00",
+    "updatedAt": "2026-06-24T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 3500,
+    "date": "2026-06-24",
+    "time": "18:00",
+    "address": "House 81, Street 25, Madina Town, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-23T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-23T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-24T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-24T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_043",
+    "type": "digital",
+    "listingId": "skl_013",
+    "listingTitle": "KDP Ebook Cover & Interior",
+    "providerId": "usr_033",
+    "customerId": "usr_002",
+    "status": "in-progress",
+    "createdAt": "2026-11-28T12:00:00",
+    "updatedAt": "2026-11-28T15:00:00",
+    "notes": "",
+    "price": 11000,
+    "date": "2026-11-28",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-12-01",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-28T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_044",
+    "type": "digital",
+    "listingId": "skl_004",
+    "listingTitle": "Reels & Short-Form Video Editing",
+    "providerId": "usr_028",
+    "customerId": "usr_003",
+    "status": "completed",
+    "createdAt": "2026-08-02T12:00:00",
+    "updatedAt": "2026-08-02T15:00:00",
+    "notes": "",
+    "price": 12000,
+    "date": "2026-08-02",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-08-07",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-02T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-02T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-02T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-02T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_045",
+    "type": "digital",
+    "listingId": "skl_008",
+    "listingTitle": "Landing Page Development",
+    "providerId": "usr_030",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-06-30T12:00:00",
+    "updatedAt": "2026-06-30T15:00:00",
+    "notes": "",
+    "price": 105000,
+    "date": "2026-06-30",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-07-09",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-30T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-30T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-30T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-30T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_046",
+    "type": "local",
+    "listingId": "svc_028",
+    "listingTitle": "Door & Lock Fixing",
+    "providerId": "usr_026",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-07-16T12:00:00",
+    "updatedAt": "2026-07-20T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4900,
+    "date": "2026-07-20",
+    "time": "10:30",
+    "address": "House 152, Street 9, Bahria Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-16T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-16T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-20T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-20T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_047",
+    "type": "local",
+    "listingId": "svc_014",
+    "listingTitle": "Washing Machine Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-07-22T12:00:00",
+    "updatedAt": "2026-07-25T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4000,
+    "date": "2026-07-25",
+    "time": "18:00",
+    "address": "House 84, Street 29, D Ground, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-22T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-22T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-25T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-25T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_048",
+    "type": "local",
+    "listingId": "svc_020",
+    "listingTitle": "Kitchen Deep Cleaning",
+    "providerId": "usr_022",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-10-02T12:00:00",
+    "updatedAt": "2026-10-07T15:00:00",
+    "notes": "",
+    "price": 8000,
+    "date": "2026-10-07",
+    "time": "18:00",
+    "address": "House 226, Street 29, DHA, Karachi",
+    "city": "Karachi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-02T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-02T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-07T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-07T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_049",
+    "type": "digital",
+    "listingId": "skl_013",
+    "listingTitle": "KDP Ebook Cover & Interior",
+    "providerId": "usr_033",
+    "customerId": "usr_010",
+    "status": "completed",
+    "createdAt": "2026-09-17T12:00:00",
+    "updatedAt": "2026-09-17T15:00:00",
+    "notes": "",
+    "price": 21500,
+    "date": "2026-09-17",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-09-22",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-17T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-17T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-17T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-17T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_050",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-07-28T12:00:00",
+    "updatedAt": "2026-07-29T15:00:00",
+    "notes": "",
+    "price": 3500,
+    "date": "2026-07-29",
+    "time": "12:00",
+    "address": "House 210, Street 17, D Ground, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-29T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-29T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_051",
+    "type": "digital",
+    "listingId": "skl_011",
+    "listingTitle": "SEO Audit & Strategy",
+    "providerId": "usr_032",
+    "customerId": "usr_011",
+    "status": "completed",
+    "createdAt": "2026-06-14T12:00:00",
+    "updatedAt": "2026-06-14T15:00:00",
+    "notes": "",
+    "price": 12000,
+    "date": "2026-06-14",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-06-18",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-14T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-14T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-14T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-14T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_052",
+    "type": "digital",
+    "listingId": "skl_014",
+    "listingTitle": "Website Copywriting",
+    "providerId": "usr_033",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-09-28T12:00:00",
+    "updatedAt": "2026-09-28T15:00:00",
+    "notes": "",
+    "price": 2500,
+    "date": "2026-09-28",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-10-01",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_053",
+    "type": "local",
+    "listingId": "svc_017",
+    "listingTitle": "Cockroach & Ant Control",
+    "providerId": "usr_021",
+    "customerId": "usr_009",
+    "status": "completed",
+    "createdAt": "2026-06-24T12:00:00",
+    "updatedAt": "2026-06-27T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4000,
+    "date": "2026-06-27",
+    "time": "12:00",
+    "address": "House 28, Street 17, University Town, Peshawar",
+    "city": "Peshawar",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-27T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-27T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_054",
+    "type": "digital",
+    "listingId": "skl_019",
+    "listingTitle": "Minimal Modern Logo Design",
+    "providerId": "usr_036",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-07-18T12:00:00",
+    "updatedAt": "2026-07-18T15:00:00",
+    "notes": "",
+    "price": 25000,
+    "date": "2026-07-18",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-07-26",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-18T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-18T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-18T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-18T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_055",
+    "type": "local",
+    "listingId": "svc_008",
+    "listingTitle": "Sofa & Carpet Shampooing",
+    "providerId": "usr_016",
+    "customerId": "usr_004",
+    "status": "pending",
+    "createdAt": "2026-12-08T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "",
+    "price": 5200,
+    "date": "2026-12-12",
+    "time": "09:00",
+    "address": "House 17, Street 21, DHA, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-08T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_056",
+    "type": "digital",
+    "listingId": "skl_001",
+    "listingTitle": "Brand Identity Kit",
+    "providerId": "usr_027",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-06-28T12:00:00",
+    "updatedAt": "2026-06-28T15:00:00",
+    "notes": "",
+    "price": 21000,
+    "date": "2026-06-28",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-07-05",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-28T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-28T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_057",
+    "type": "digital",
+    "listingId": "skl_015",
+    "listingTitle": "Real Estate Photo Enhancement",
+    "providerId": "usr_034",
+    "customerId": "usr_011",
+    "status": "cancelled",
+    "createdAt": "2026-11-15T12:00:00",
+    "updatedAt": "2026-11-15T15:00:00",
+    "notes": "",
+    "price": 10500,
+    "date": "2026-11-15",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-11-23",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-15T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-11-15T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_058",
+    "type": "local",
+    "listingId": "svc_009",
+    "listingTitle": "Furniture Repair & Polish",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "completed",
+    "createdAt": "2026-10-26T12:00:00",
+    "updatedAt": "2026-10-28T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 7600,
+    "date": "2026-10-28",
+    "time": "10:30",
+    "address": "House 41, Street 2, Saddar, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-26T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-26T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_059",
+    "type": "digital",
+    "listingId": "skl_007",
+    "listingTitle": "Responsive Business Website",
+    "providerId": "usr_030",
+    "customerId": "usr_011",
+    "status": "completed",
+    "createdAt": "2026-07-20T12:00:00",
+    "updatedAt": "2026-07-20T15:00:00",
+    "notes": "",
+    "price": 56000,
+    "date": "2026-07-20",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-07-28",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-20T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-20T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-20T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-20T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_060",
+    "type": "local",
+    "listingId": "svc_021",
+    "listingTitle": "UPS & Inverter Installation",
+    "providerId": "usr_023",
+    "customerId": "usr_011",
+    "status": "completed",
+    "createdAt": "2026-11-17T12:00:00",
+    "updatedAt": "2026-11-21T15:00:00",
+    "notes": "Second floor apartment.",
+    "price": 4400,
+    "date": "2026-11-21",
+    "time": "18:00",
+    "address": "House 138, Street 1, Model Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-17T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-17T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-21T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-21T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_061",
+    "type": "local",
+    "listingId": "svc_017",
+    "listingTitle": "Cockroach & Ant Control",
+    "providerId": "usr_021",
+    "customerId": "usr_009",
+    "status": "cancelled",
+    "createdAt": "2026-08-07T12:00:00",
+    "updatedAt": "2026-08-10T15:00:00",
+    "notes": "",
+    "price": 4000,
+    "date": "2026-08-10",
+    "time": "10:30",
+    "address": "House 165, Street 2, Hayatabad, Peshawar",
+    "city": "Peshawar",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-07T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-08-07T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_062",
+    "type": "digital",
+    "listingId": "skl_009",
+    "listingTitle": "Event & Wedding Photography",
+    "providerId": "usr_031",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-11-23T12:00:00",
+    "updatedAt": "2026-11-23T15:00:00",
+    "notes": "",
+    "price": 29000,
+    "date": "2026-11-23",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-11-27",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-23T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-23T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-23T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-23T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_063",
+    "type": "digital",
+    "listingId": "skl_007",
+    "listingTitle": "Responsive Business Website",
+    "providerId": "usr_030",
+    "customerId": "usr_006",
+    "status": "cancelled",
+    "createdAt": "2026-07-05T12:00:00",
+    "updatedAt": "2026-07-05T15:00:00",
+    "notes": "",
+    "price": 16000,
+    "date": "2026-07-05",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-07-08",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-05T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-07-05T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_064",
+    "type": "digital",
+    "listingId": "skl_007",
+    "listingTitle": "Responsive Business Website",
+    "providerId": "usr_030",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-07-24T12:00:00",
+    "updatedAt": "2026-07-24T15:00:00",
+    "notes": "",
+    "price": 32000,
+    "date": "2026-07-24",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Need it for my online store launch.",
+    "dueDate": "2026-07-29",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-24T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-24T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_065",
+    "type": "local",
+    "listingId": "svc_016",
+    "listingTitle": "Water Tank Cleaning & Repair",
+    "providerId": "usr_020",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-10-11T12:00:00",
+    "updatedAt": "2026-10-12T15:00:00",
+    "notes": "",
+    "price": 1800,
+    "date": "2026-10-12",
+    "time": "09:00",
+    "address": "House 112, Street 24, Cantt, Multan",
+    "city": "Multan",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-11T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-11T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-12T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-12T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_066",
+    "type": "local",
+    "listingId": "svc_009",
+    "listingTitle": "Furniture Repair & Polish",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "completed",
+    "createdAt": "2026-07-20T12:00:00",
+    "updatedAt": "2026-07-21T15:00:00",
+    "notes": "",
+    "price": 7600,
+    "date": "2026-07-21",
+    "time": "09:00",
+    "address": "House 160, Street 30, Saddar, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-20T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-20T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-21T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-21T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_067",
+    "type": "digital",
+    "listingId": "skl_001",
+    "listingTitle": "Brand Identity Kit",
+    "providerId": "usr_027",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-06-24T12:00:00",
+    "updatedAt": "2026-06-24T15:00:00",
+    "notes": "",
+    "price": 21000,
+    "date": "2026-06-24",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-07-01",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-24T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-24T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_068",
+    "type": "digital",
+    "listingId": "skl_003",
+    "listingTitle": "YouTube Video Editing",
+    "providerId": "usr_028",
+    "customerId": "usr_003",
+    "status": "completed",
+    "createdAt": "2026-11-12T12:00:00",
+    "updatedAt": "2026-11-12T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-11-12",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-11-14",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-12T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-12T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-12T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-12T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_069",
+    "type": "local",
+    "listingId": "svc_015",
+    "listingTitle": "Water Seepage Treatment",
+    "providerId": "usr_020",
+    "customerId": "usr_008",
+    "status": "completed",
+    "createdAt": "2026-06-21T12:00:00",
+    "updatedAt": "2026-06-22T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 5700,
+    "date": "2026-06-22",
+    "time": "18:00",
+    "address": "House 162, Street 10, Gulgasht, Multan",
+    "city": "Multan",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-21T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-21T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-22T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-22T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_070",
+    "type": "local",
+    "listingId": "svc_008",
+    "listingTitle": "Sofa & Carpet Shampooing",
+    "providerId": "usr_016",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-08-24T12:00:00",
+    "updatedAt": "2026-08-28T15:00:00",
+    "notes": "",
+    "price": 5200,
+    "date": "2026-08-28",
+    "time": "12:00",
+    "address": "House 6, Street 12, Johar Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-24T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-24T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-28T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-28T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_071",
+    "type": "digital",
+    "listingId": "skl_012",
+    "listingTitle": "Monthly Social Media Management",
+    "providerId": "usr_032",
+    "customerId": "usr_002",
+    "status": "completed",
+    "createdAt": "2026-09-04T12:00:00",
+    "updatedAt": "2026-09-04T15:00:00",
+    "notes": "",
+    "price": 79000,
+    "date": "2026-09-04",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-09-12",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-04T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-04T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-04T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-04T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_072",
+    "type": "digital",
+    "listingId": "skl_001",
+    "listingTitle": "Brand Identity Kit",
+    "providerId": "usr_027",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-09-27T12:00:00",
+    "updatedAt": "2026-09-27T15:00:00",
+    "notes": "",
+    "price": 21000,
+    "date": "2026-09-27",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-10-04",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-27T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-09-27T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-09-27T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-09-27T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_073",
+    "type": "local",
+    "listingId": "svc_013",
+    "listingTitle": "Refrigerator Repair",
+    "providerId": "usr_019",
+    "customerId": "usr_007",
+    "status": "pending",
+    "createdAt": "2026-12-08T12:00:00",
+    "updatedAt": "2026-12-01T12:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 3500,
+    "date": "2026-12-13",
+    "time": "12:00",
+    "address": "House 44, Street 14, Peoples Colony, Faisalabad",
+    "city": "Faisalabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-12-08T12:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_074",
+    "type": "digital",
+    "listingId": "skl_002",
+    "listingTitle": "Mascot Logo Design",
+    "providerId": "usr_027",
+    "customerId": "usr_006",
+    "status": "completed",
+    "createdAt": "2026-06-15T12:00:00",
+    "updatedAt": "2026-06-15T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-06-15",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-06-19",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-06-15T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-06-15T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-06-15T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_075",
+    "type": "digital",
+    "listingId": "skl_019",
+    "listingTitle": "Minimal Modern Logo Design",
+    "providerId": "usr_036",
+    "customerId": "usr_004",
+    "status": "cancelled",
+    "createdAt": "2026-09-10T12:00:00",
+    "updatedAt": "2026-09-10T15:00:00",
+    "notes": "",
+    "price": 25000,
+    "date": "2026-09-10",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-09-18",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-10T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-09-10T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_076",
+    "type": "digital",
+    "listingId": "skl_010",
+    "listingTitle": "Portrait Retouching",
+    "providerId": "usr_031",
+    "customerId": "usr_011",
+    "status": "cancelled",
+    "createdAt": "2026-08-07T12:00:00",
+    "updatedAt": "2026-08-07T15:00:00",
+    "notes": "",
+    "price": 3000,
+    "date": "2026-08-07",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Target audience is university students.",
+    "dueDate": "2026-08-09",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-07T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-08-07T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_077",
+    "type": "local",
+    "listingId": "svc_002",
+    "listingTitle": "Water Seepage Treatment",
+    "providerId": "usr_013",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-10-12T12:00:00",
+    "updatedAt": "2026-10-17T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 4000,
+    "date": "2026-10-17",
+    "time": "09:00",
+    "address": "House 161, Street 11, Johar Town, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-10-12T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-10-12T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-10-17T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-10-17T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_078",
+    "type": "digital",
+    "listingId": "skl_003",
+    "listingTitle": "YouTube Video Editing",
+    "providerId": "usr_028",
+    "customerId": "usr_008",
+    "status": "cancelled",
+    "createdAt": "2026-09-30T12:00:00",
+    "updatedAt": "2026-09-30T15:00:00",
+    "notes": "",
+    "price": 5000,
+    "date": "2026-09-30",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "basic",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-10-02",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-30T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-09-30T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_079",
+    "type": "local",
+    "listingId": "svc_009",
+    "listingTitle": "Furniture Repair & Polish",
+    "providerId": "usr_017",
+    "customerId": "usr_005",
+    "status": "cancelled",
+    "createdAt": "2026-09-17T12:00:00",
+    "updatedAt": "2026-09-19T15:00:00",
+    "notes": "Please call before arriving.",
+    "price": 7600,
+    "date": "2026-09-19",
+    "time": "14:00",
+    "address": "House 33, Street 18, Satellite Town, Rawalpindi",
+    "city": "Rawalpindi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-09-17T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-09-17T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_080",
+    "type": "digital",
+    "listingId": "skl_017",
+    "listingTitle": "Wireframes & Clickable Prototype",
+    "providerId": "usr_035",
+    "customerId": "usr_007",
+    "status": "cancelled",
+    "createdAt": "2026-07-23T12:00:00",
+    "updatedAt": "2026-07-23T15:00:00",
+    "notes": "",
+    "price": 36000,
+    "date": "2026-07-23",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "standard",
+    "requirements": "Please keep the style minimal and modern.",
+    "dueDate": "2026-07-27",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-23T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-07-23T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_081",
+    "type": "local",
+    "listingId": "svc_021",
+    "listingTitle": "UPS & Inverter Installation",
+    "providerId": "usr_023",
+    "customerId": "usr_004",
+    "status": "completed",
+    "createdAt": "2026-11-06T12:00:00",
+    "updatedAt": "2026-11-09T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 4400,
+    "date": "2026-11-09",
+    "time": "14:00",
+    "address": "House 165, Street 29, DHA, Lahore",
+    "city": "Lahore",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-11-06T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-11-06T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-11-09T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-11-09T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_082",
+    "type": "local",
+    "listingId": "svc_011",
+    "listingTitle": "Texture & Feature Wall Design",
+    "providerId": "usr_018",
+    "customerId": "usr_006",
+    "status": "cancelled",
+    "createdAt": "2026-07-20T12:00:00",
+    "updatedAt": "2026-07-23T15:00:00",
+    "notes": "Gate code is at the front desk.",
+    "price": 12400,
+    "date": "2026-07-23",
+    "time": "16:00",
+    "address": "House 134, Street 12, Clifton, Karachi",
+    "city": "Karachi",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-20T12:00:00"
+      },
+      {
+        "status": "cancelled",
+        "at": "2026-07-20T17:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_083",
+    "type": "digital",
+    "listingId": "skl_009",
+    "listingTitle": "Event & Wedding Photography",
+    "providerId": "usr_031",
+    "customerId": "usr_007",
+    "status": "completed",
+    "createdAt": "2026-07-10T12:00:00",
+    "updatedAt": "2026-07-10T15:00:00",
+    "notes": "",
+    "price": 50500,
+    "date": "2026-07-10",
+    "time": "—",
+    "address": "",
+    "city": "",
+    "package": "premium",
+    "requirements": "Brand colors are navy and gold. Reference files shared in chat.",
+    "dueDate": "2026-07-17",
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-07-10T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-07-10T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-07-10T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-07-10T16:00:00"
+      }
+    ]
+  },
+  {
+    "id": "bkg_084",
+    "type": "local",
+    "listingId": "svc_026",
+    "listingTitle": "Garden Design & Planting",
+    "providerId": "usr_025",
+    "customerId": "usr_005",
+    "status": "completed",
+    "createdAt": "2026-08-26T12:00:00",
+    "updatedAt": "2026-08-30T15:00:00",
+    "notes": "",
+    "price": 3600,
+    "date": "2026-08-30",
+    "time": "12:00",
+    "address": "House 51, Street 4, F-7, Islamabad",
+    "city": "Islamabad",
+    "package": null,
+    "requirements": "",
+    "dueDate": null,
+    "history": [
+      {
+        "status": "pending",
+        "at": "2026-08-26T12:00:00"
+      },
+      {
+        "status": "confirmed",
+        "at": "2026-08-26T14:00:00"
+      },
+      {
+        "status": "in-progress",
+        "at": "2026-08-30T12:00:00"
+      },
+      {
+        "status": "completed",
+        "at": "2026-08-30T16:00:00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "skl_001",
+    "type": "digital",
+    "providerId": "usr_027",
+    "categoryId": "graphic-design",
+    "title": "Brand Identity Kit",
+    "description": "Get high-quality brand identity kit tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 6000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "3 designs",
+          "Print-ready files"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 21000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source",
+          "Social media sizes",
+          "Commercial license"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Photoshop",
+      "Canva",
+      "InDesign"
+    ],
+    "city": "Lahore",
+    "rating": 4.7,
+    "reviewsCount": 3,
+    "orders": 42,
+    "status": "active",
+    "createdAt": "2026-07-29T11:27:00",
+    "images": [
+      "assets/photos/graphic-design-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_002",
+    "type": "digital",
+    "providerId": "usr_027",
+    "categoryId": "logo-design",
+    "title": "Mascot Logo Design",
+    "description": "Get high-quality mascot logo design tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 5000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9500,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 17000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette",
+          "Social media kit",
+          "Brand guidelines"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Figma"
+    ],
+    "city": "Lahore",
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "orders": 80,
+    "status": "active",
+    "createdAt": "2026-07-29T11:27:00",
+    "images": [
+      "assets/photos/logo-design-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_003",
+    "type": "digital",
+    "providerId": "usr_028",
+    "categoryId": "video-editing",
+    "title": "YouTube Video Editing",
+    "description": "Get high-quality youtube video editing tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 5000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 10000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 17500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles",
+          "Motion graphics",
+          "Source project files"
+        ]
+      }
+    },
+    "software": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "city": "Karachi",
+    "rating": 4.4,
+    "reviewsCount": 5,
+    "orders": 68,
+    "status": "active",
+    "createdAt": "2026-02-24T01:29:00",
+    "images": [
+      "assets/photos/video-editing-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_004",
+    "type": "digital",
+    "providerId": "usr_028",
+    "categoryId": "video-editing",
+    "title": "Reels & Short-Form Video Editing",
+    "description": "Get high-quality reels & short-form video editing tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 6000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 12000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 21000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles",
+          "Motion graphics",
+          "Source project files"
+        ]
+      }
+    },
+    "software": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "city": "Karachi",
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "orders": 19,
+    "status": "active",
+    "createdAt": "2026-02-24T01:29:00",
+    "images": [
+      "assets/photos/video-editing-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_005",
+    "type": "digital",
+    "providerId": "usr_029",
+    "categoryId": "content-writing",
+    "title": "Product Descriptions",
+    "description": "Get high-quality product descriptions tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 4500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "500 words",
+          "SEO keywords"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 16000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description",
+          "Topic research",
+          "Images sourced"
+        ]
+      }
+    },
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "city": "Islamabad",
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "orders": 112,
+    "status": "active",
+    "createdAt": "2026-10-02T07:37:00",
+    "images": [
+      "assets/photos/content-writing-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_006",
+    "type": "digital",
+    "providerId": "usr_029",
+    "categoryId": "content-writing",
+    "title": "SEO Blog Articles",
+    "description": "Get high-quality seo blog articles tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 3500,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "500 words",
+          "SEO keywords"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 7000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 12500,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description",
+          "Topic research",
+          "Images sourced"
+        ]
+      }
+    },
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "city": "Islamabad",
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "orders": 18,
+    "status": "active",
+    "createdAt": "2026-10-02T07:37:00",
+    "images": [
+      "assets/photos/content-writing-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_007",
+    "type": "digital",
+    "providerId": "usr_030",
+    "categoryId": "web-dev",
+    "title": "Responsive Business Website",
+    "description": "Get high-quality responsive business website tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 16000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "1 responsive page",
+          "Contact form"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 32000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 56000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages",
+          "SEO setup",
+          "Admin training"
+        ]
+      }
+    },
+    "software": [
+      "HTML/CSS",
+      "JavaScript",
+      "WordPress",
+      "VS Code"
+    ],
+    "city": "Karachi",
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "orders": 54,
+    "status": "active",
+    "createdAt": "2026-06-06T10:23:00",
+    "images": [
+      "assets/photos/web-dev-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_008",
+    "type": "digital",
+    "providerId": "usr_030",
+    "categoryId": "web-dev",
+    "title": "Landing Page Development",
+    "description": "Get high-quality landing page development tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 30000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "1 responsive page",
+          "Contact form"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 60000,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 105000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages",
+          "SEO setup",
+          "Admin training"
+        ]
+      }
+    },
+    "software": [
+      "HTML/CSS",
+      "JavaScript",
+      "WordPress",
+      "VS Code"
+    ],
+    "city": "Karachi",
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 119,
+    "status": "active",
+    "createdAt": "2026-06-06T10:23:00",
+    "images": [
+      "assets/photos/web-dev-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_009",
+    "type": "digital",
+    "providerId": "usr_031",
+    "categoryId": "photography",
+    "title": "Event & Wedding Photography",
+    "description": "Get high-quality event & wedding photography tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 14500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1-hour session",
+          "15 edited photos"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 29000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 50500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup",
+          "Extra outfit/location",
+          "Raw files"
+        ]
+      }
+    },
+    "software": [
+      "Lightroom",
+      "Photoshop",
+      "Capture One"
+    ],
+    "city": "Lahore",
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "orders": 60,
+    "status": "active",
+    "createdAt": "2026-09-08T01:59:00",
+    "images": [
+      "assets/photos/photography-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_010",
+    "type": "digital",
+    "providerId": "usr_031",
+    "categoryId": "photo-editing",
+    "title": "Portrait Retouching",
+    "description": "Get high-quality portrait retouching tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 3000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 6000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 10500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching",
+          "High-resolution export",
+          "Commercial use"
+        ]
+      }
+    },
+    "software": [
+      "Photoshop",
+      "Lightroom"
+    ],
+    "city": "Lahore",
+    "rating": 4.7,
+    "reviewsCount": 6,
+    "orders": 87,
+    "status": "active",
+    "createdAt": "2026-09-08T01:59:00",
+    "images": [
+      "assets/photos/photo-editing-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_011",
+    "type": "digital",
+    "providerId": "usr_032",
+    "categoryId": "digital-marketing",
+    "title": "SEO Audit & Strategy",
+    "description": "Get high-quality seo audit & strategy tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "Account audit",
+          "1 ad campaign"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 24000,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 42000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting",
+          "A/B testing",
+          "Monthly strategy call"
+        ]
+      }
+    },
+    "software": [
+      "Meta Ads Manager",
+      "Google Analytics",
+      "Semrush"
+    ],
+    "city": "Islamabad",
+    "rating": 5.0,
+    "reviewsCount": 2,
+    "orders": 48,
+    "status": "active",
+    "createdAt": "2026-07-20T06:44:00",
+    "images": [
+      "assets/photos/digital-marketing-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_012",
+    "type": "digital",
+    "providerId": "usr_032",
+    "categoryId": "digital-marketing",
+    "title": "Monthly Social Media Management",
+    "description": "Get high-quality monthly social media management tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 22500,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Account audit",
+          "1 ad campaign"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 45000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 79000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting",
+          "A/B testing",
+          "Monthly strategy call"
+        ]
+      }
+    },
+    "software": [
+      "Meta Ads Manager",
+      "Google Analytics",
+      "Semrush"
+    ],
+    "city": "Islamabad",
+    "rating": 5.0,
+    "reviewsCount": 6,
+    "orders": 108,
+    "status": "active",
+    "createdAt": "2026-07-20T06:44:00",
+    "images": [
+      "assets/photos/digital-marketing-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_013",
+    "type": "digital",
+    "providerId": "usr_033",
+    "categoryId": "ebook",
+    "title": "KDP Ebook Cover & Interior",
+    "description": "Get high-quality kdp ebook cover & interior tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 11000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 21500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 38000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design",
+          "KDP-ready files",
+          "EPUB + PDF"
+        ]
+      }
+    },
+    "software": [
+      "InDesign",
+      "Canva",
+      "Kindle Create"
+    ],
+    "city": "Multan",
+    "rating": 5.0,
+    "reviewsCount": 5,
+    "orders": 22,
+    "status": "active",
+    "createdAt": "2026-03-19T08:02:00",
+    "images": [
+      "assets/photos/ebook-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_014",
+    "type": "digital",
+    "providerId": "usr_033",
+    "categoryId": "content-writing",
+    "title": "Website Copywriting",
+    "description": "Get high-quality website copywriting tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 2500,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "500 words",
+          "SEO keywords"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 5000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 8500,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description",
+          "Topic research",
+          "Images sourced"
+        ]
+      }
+    },
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "city": "Multan",
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "orders": 89,
+    "status": "active",
+    "createdAt": "2026-03-19T08:02:00",
+    "images": [
+      "assets/photos/content-writing-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_015",
+    "type": "digital",
+    "providerId": "usr_034",
+    "categoryId": "photo-editing",
+    "title": "Real Estate Photo Enhancement",
+    "description": "Get high-quality real estate photo enhancement tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 3000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 6000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 10500,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching",
+          "High-resolution export",
+          "Commercial use"
+        ]
+      }
+    },
+    "software": [
+      "Photoshop",
+      "Lightroom"
+    ],
+    "city": "Karachi",
+    "rating": 5.0,
+    "reviewsCount": 6,
+    "orders": 55,
+    "status": "active",
+    "createdAt": "2026-10-03T06:12:00",
+    "images": [
+      "assets/photos/photo-editing-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_016",
+    "type": "digital",
+    "providerId": "usr_034",
+    "categoryId": "photo-editing",
+    "title": "Portrait Retouching",
+    "description": "Get high-quality portrait retouching tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 4500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 16000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching",
+          "High-resolution export",
+          "Commercial use"
+        ]
+      }
+    },
+    "software": [
+      "Photoshop",
+      "Lightroom"
+    ],
+    "city": "Karachi",
+    "rating": 5.0,
+    "reviewsCount": 4,
+    "orders": 66,
+    "status": "active",
+    "createdAt": "2026-10-03T06:12:00",
+    "images": [
+      "assets/photos/photo-editing-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_017",
+    "type": "digital",
+    "providerId": "usr_035",
+    "categoryId": "ui-ux",
+    "title": "Wireframes & Clickable Prototype",
+    "description": "Get high-quality wireframes & clickable prototype tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 18000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1 screen design",
+          "Style guide"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 36000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 63000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens",
+          "Clickable prototype",
+          "Figma source files"
+        ]
+      }
+    },
+    "software": [
+      "Figma",
+      "Adobe XD",
+      "Framer"
+    ],
+    "city": "Lahore",
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 136,
+    "status": "active",
+    "createdAt": "2026-03-13T03:25:00",
+    "images": [
+      "assets/photos/ui-ux-1.jpg"
+    ]
+  },
+  {
+    "id": "skl_018",
+    "type": "digital",
+    "providerId": "usr_035",
+    "categoryId": "graphic-design",
+    "title": "Social Media Post Designs",
+    "description": "Get high-quality social media post designs tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 4000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "3 designs",
+          "Print-ready files"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 8000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 14000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source",
+          "Social media sizes",
+          "Commercial license"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Photoshop",
+      "Canva",
+      "InDesign"
+    ],
+    "city": "Lahore",
+    "rating": 4.0,
+    "reviewsCount": 2,
+    "orders": 73,
+    "status": "active",
+    "createdAt": "2026-03-13T03:25:00",
+    "images": [
+      "assets/photos/graphic-design-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_019",
+    "type": "digital",
+    "providerId": "usr_036",
+    "categoryId": "logo-design",
+    "title": "Minimal Modern Logo Design",
+    "description": "Get high-quality minimal modern logo design tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 7000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 14500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 25000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette",
+          "Social media kit",
+          "Brand guidelines"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Figma"
+    ],
+    "city": "Peshawar",
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 121,
+    "status": "active",
+    "createdAt": "2026-06-19T03:03:00",
+    "images": [
+      "assets/photos/logo-design-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_020",
+    "type": "digital",
+    "providerId": "usr_036",
+    "categoryId": "logo-design",
+    "title": "Mascot Logo Design",
+    "description": "Get high-quality mascot logo design tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 5000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 17000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette",
+          "Social media kit",
+          "Brand guidelines"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Figma"
+    ],
+    "city": "Peshawar",
+    "rating": 4.7,
+    "reviewsCount": 6,
+    "orders": 97,
+    "status": "active",
+    "createdAt": "2026-06-19T03:03:00",
+    "images": [
+      "assets/photos/logo-design-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_021",
+    "type": "digital",
+    "providerId": "usr_037",
+    "categoryId": "photography",
+    "title": "Professional Headshots",
+    "description": "Get high-quality professional headshots tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 9500,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "1-hour session",
+          "15 edited photos"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 19000,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 33500,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup",
+          "Extra outfit/location",
+          "Raw files"
+        ]
+      }
+    },
+    "software": [
+      "Lightroom",
+      "Photoshop",
+      "Capture One"
+    ],
+    "city": "Islamabad",
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "orders": 9,
+    "status": "active",
+    "createdAt": "2026-05-14T02:37:00",
+    "images": [
+      "assets/photos/photography-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_022",
+    "type": "digital",
+    "providerId": "usr_037",
+    "categoryId": "video-editing",
+    "title": "Wedding Highlight Film Editing",
+    "description": "Get high-quality wedding highlight film editing tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 7500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 15000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 26000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles",
+          "Motion graphics",
+          "Source project files"
+        ]
+      }
+    },
+    "software": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "city": "Islamabad",
+    "rating": 4.0,
+    "reviewsCount": 2,
+    "orders": 38,
+    "status": "active",
+    "createdAt": "2026-05-14T02:37:00",
+    "images": [
+      "assets/photos/video-editing-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_023",
+    "type": "digital",
+    "providerId": "usr_039",
+    "categoryId": "content-writing",
+    "title": "Website Copywriting",
+    "description": "Get high-quality website copywriting tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 4500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "500 words",
+          "SEO keywords"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 16000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "500 words",
+          "SEO keywords",
+          "Plagiarism check",
+          "Meta description",
+          "Topic research",
+          "Images sourced"
+        ]
+      }
+    },
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "city": "Karachi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "pending",
+    "createdAt": "2026-11-29T01:07:00",
+    "images": [
+      "assets/photos/content-writing-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_024",
+    "type": "digital",
+    "providerId": "usr_040",
+    "categoryId": "graphic-design",
+    "title": "Social Media Post Designs",
+    "description": "Get high-quality social media post designs tailored to your brand. I start with a short brief to understand your goals, share progress updates, and deliver polished, ready-to-use files. Pick the package that fits your needs or message me for a custom offer.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 6000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "3 designs",
+          "Print-ready files"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 21000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source",
+          "Social media sizes",
+          "Commercial license"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Photoshop",
+      "Canva",
+      "InDesign"
+    ],
+    "city": "Rawalpindi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "pending",
+    "createdAt": "2026-12-01T07:13:00",
+    "images": [
+      "assets/photos/graphic-design-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_025",
+    "type": "digital",
+    "providerId": "usr_051",
+    "categoryId": "video-editing",
+    "title": "Camera Footage Editing",
+    "description": "Camera Footage Editing by an experienced video editing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 5000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 10000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 17500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 5 min of footage",
+          "Color correction",
+          "Background music",
+          "Subtitles",
+          "Motion graphics",
+          "Source project files"
+        ]
+      }
+    },
+    "software": [
+      "Premiere Pro",
+      "After Effects",
+      "DaVinci Resolve"
+    ],
+    "city": "Islamabad",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-11T10:00:00",
+    "images": [
+      "assets/photos/video-editing-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_026",
+    "type": "digital",
+    "providerId": "usr_052",
+    "categoryId": "photography",
+    "title": "Lens & Detail Photography",
+    "description": "Lens & Detail Photography by an experienced photography professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 14500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1-hour session",
+          "15 edited photos"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 29000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 50500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup",
+          "Extra outfit/location",
+          "Raw files"
+        ]
+      }
+    },
+    "software": [
+      "Lightroom",
+      "Photoshop",
+      "Capture One"
+    ],
+    "city": "Rawalpindi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-12T10:00:00",
+    "images": [
+      "assets/photos/photography-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_027",
+    "type": "digital",
+    "providerId": "usr_053",
+    "categoryId": "photography",
+    "title": "Event Photography Package",
+    "description": "Event Photography Package by an experienced photography professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 14500,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1-hour session",
+          "15 edited photos"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 29000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 50500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1-hour session",
+          "15 edited photos",
+          "Online gallery",
+          "Lighting setup",
+          "Extra outfit/location",
+          "Raw files"
+        ]
+      }
+    },
+    "software": [
+      "Lightroom",
+      "Photoshop",
+      "Capture One"
+    ],
+    "city": "Faisalabad",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-13T10:00:00",
+    "images": [
+      "assets/photos/photography-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_028",
+    "type": "digital",
+    "providerId": "usr_054",
+    "categoryId": "photo-editing",
+    "title": "Colour Correction & Retouching",
+    "description": "Colour Correction & Retouching by an experienced photo editing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 3000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 6000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 10500,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 10 images",
+          "Background cleanup",
+          "Color grading",
+          "Skin retouching",
+          "High-resolution export",
+          "Commercial use"
+        ]
+      }
+    },
+    "software": [
+      "Photoshop",
+      "Lightroom"
+    ],
+    "city": "Multan",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-14T10:00:00",
+    "images": [
+      "assets/photos/photo-editing-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_029",
+    "type": "digital",
+    "providerId": "usr_055",
+    "categoryId": "graphic-design",
+    "title": "Print & Brand Colour Design",
+    "description": "Print & Brand Colour Design by an experienced graphic designing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 6000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "3 designs",
+          "Print-ready files"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 21000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "3 designs",
+          "Print-ready files",
+          "Brand colors",
+          "Editable source",
+          "Social media sizes",
+          "Commercial license"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Photoshop",
+      "Canva",
+      "InDesign"
+    ],
+    "city": "Peshawar",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-15T10:00:00",
+    "images": [
+      "assets/photos/graphic-design-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_030",
+    "type": "digital",
+    "providerId": "usr_056",
+    "categoryId": "logo-design",
+    "title": "Vector Logo Redesign",
+    "description": "Vector Logo Redesign by an experienced logo designing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 5000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 9500,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 17000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "2 logo concepts",
+          "Transparent PNG",
+          "Vector files",
+          "Brand color palette",
+          "Social media kit",
+          "Brand guidelines"
+        ]
+      }
+    },
+    "software": [
+      "Illustrator",
+      "Figma"
+    ],
+    "city": "Lahore",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-16T10:00:00",
+    "images": [
+      "assets/photos/logo-design-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_031",
+    "type": "digital",
+    "providerId": "usr_057",
+    "categoryId": "ebook",
+    "title": "Book Formatting for Ebooks",
+    "description": "Book Formatting for Ebooks by an experienced ebook creation professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 11000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 21500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 38000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design",
+          "KDP-ready files",
+          "EPUB + PDF"
+        ]
+      }
+    },
+    "software": [
+      "InDesign",
+      "Canva",
+      "Kindle Create"
+    ],
+    "city": "Karachi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-17T10:00:00",
+    "images": [
+      "assets/photos/ebook-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_032",
+    "type": "digital",
+    "providerId": "usr_058",
+    "categoryId": "ebook",
+    "title": "Ebook Cover Design",
+    "description": "Ebook Cover Design by an experienced ebook creation professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 11000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 21500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 38000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design",
+          "KDP-ready files",
+          "EPUB + PDF"
+        ]
+      }
+    },
+    "software": [
+      "InDesign",
+      "Canva",
+      "Kindle Create"
+    ],
+    "city": "Islamabad",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-18T10:00:00",
+    "images": [
+      "assets/photos/ebook-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_033",
+    "type": "digital",
+    "providerId": "usr_059",
+    "categoryId": "ebook",
+    "title": "Manuscript to Ebook",
+    "description": "Manuscript to Ebook by an experienced ebook creation professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 11000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 21500,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 38000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "Up to 20 pages",
+          "Professional formatting",
+          "Table of contents",
+          "Cover design",
+          "KDP-ready files",
+          "EPUB + PDF"
+        ]
+      }
+    },
+    "software": [
+      "InDesign",
+      "Canva",
+      "Kindle Create"
+    ],
+    "city": "Rawalpindi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-19T10:00:00",
+    "images": [
+      "assets/photos/ebook-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_034",
+    "type": "digital",
+    "providerId": "usr_060",
+    "categoryId": "web-dev",
+    "title": "Custom Website Coding",
+    "description": "Custom Website Coding by an experienced web development professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 16000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "1 responsive page",
+          "Contact form"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 32000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 56000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages",
+          "SEO setup",
+          "Admin training"
+        ]
+      }
+    },
+    "software": [
+      "HTML/CSS",
+      "JavaScript",
+      "WordPress",
+      "VS Code"
+    ],
+    "city": "Faisalabad",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-20T10:00:00",
+    "images": [
+      "assets/photos/web-dev-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_035",
+    "type": "digital",
+    "providerId": "usr_061",
+    "categoryId": "web-dev",
+    "title": "Website Layout to Code",
+    "description": "Website Layout to Code by an experienced web development professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 16000,
+        "delivery": 3,
+        "revisions": "1",
+        "features": [
+          "1 responsive page",
+          "Contact form"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 32000,
+        "delivery": 5,
+        "revisions": "3",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 56000,
+        "delivery": 8,
+        "revisions": "Unlimited",
+        "features": [
+          "1 responsive page",
+          "Contact form",
+          "Speed optimization",
+          "Up to 5 pages",
+          "SEO setup",
+          "Admin training"
+        ]
+      }
+    },
+    "software": [
+      "HTML/CSS",
+      "JavaScript",
+      "WordPress",
+      "VS Code"
+    ],
+    "city": "Multan",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-21T10:00:00",
+    "images": [
+      "assets/photos/web-dev-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_036",
+    "type": "digital",
+    "providerId": "usr_062",
+    "categoryId": "digital-marketing",
+    "title": "Social Media Management",
+    "description": "Social Media Management by an experienced digital marketing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "Account audit",
+          "1 ad campaign"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 24000,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 42000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting",
+          "A/B testing",
+          "Monthly strategy call"
+        ]
+      }
+    },
+    "software": [
+      "Meta Ads Manager",
+      "Google Analytics",
+      "Semrush"
+    ],
+    "city": "Peshawar",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-22T10:00:00",
+    "images": [
+      "assets/photos/digital-marketing-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_037",
+    "type": "digital",
+    "providerId": "usr_063",
+    "categoryId": "digital-marketing",
+    "title": "Performance Reporting & Growth",
+    "description": "Performance Reporting & Growth by an experienced digital marketing professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 12000,
+        "delivery": 4,
+        "revisions": "1",
+        "features": [
+          "Account audit",
+          "1 ad campaign"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 24000,
+        "delivery": 6,
+        "revisions": "3",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 42000,
+        "delivery": 9,
+        "revisions": "Unlimited",
+        "features": [
+          "Account audit",
+          "1 ad campaign",
+          "Audience targeting",
+          "Weekly reporting",
+          "A/B testing",
+          "Monthly strategy call"
+        ]
+      }
+    },
+    "software": [
+      "Meta Ads Manager",
+      "Google Analytics",
+      "Semrush"
+    ],
+    "city": "Lahore",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-23T10:00:00",
+    "images": [
+      "assets/photos/digital-marketing-4.jpg"
+    ]
+  },
+  {
+    "id": "skl_038",
+    "type": "digital",
+    "providerId": "usr_064",
+    "categoryId": "ui-ux",
+    "title": "Wireframe Design",
+    "description": "Wireframe Design by an experienced ui/ux design professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 18000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1 screen design",
+          "Style guide"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 36000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 63000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens",
+          "Clickable prototype",
+          "Figma source files"
+        ]
+      }
+    },
+    "software": [
+      "Figma",
+      "Adobe XD",
+      "Framer"
+    ],
+    "city": "Karachi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-24T10:00:00",
+    "images": [
+      "assets/photos/ui-ux-2.jpg"
+    ]
+  },
+  {
+    "id": "skl_039",
+    "type": "digital",
+    "providerId": "usr_065",
+    "categoryId": "ui-ux",
+    "title": "Mobile App UI Design",
+    "description": "Mobile App UI Design by an experienced ui/ux design professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 18000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1 screen design",
+          "Style guide"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 36000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 63000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens",
+          "Clickable prototype",
+          "Figma source files"
+        ]
+      }
+    },
+    "software": [
+      "Figma",
+      "Adobe XD",
+      "Framer"
+    ],
+    "city": "Islamabad",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-25T10:00:00",
+    "images": [
+      "assets/photos/ui-ux-3.jpg"
+    ]
+  },
+  {
+    "id": "skl_040",
+    "type": "digital",
+    "providerId": "usr_066",
+    "categoryId": "ui-ux",
+    "title": "Design System Screens",
+    "description": "Design System Screens by an experienced ui/ux design professional. The scope and price are agreed before work begins.",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": 18000,
+        "delivery": 2,
+        "revisions": "1",
+        "features": [
+          "1 screen design",
+          "Style guide"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "price": 36000,
+        "delivery": 4,
+        "revisions": "3",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": 63000,
+        "delivery": 7,
+        "revisions": "Unlimited",
+        "features": [
+          "1 screen design",
+          "Style guide",
+          "Responsive layouts",
+          "Up to 8 screens",
+          "Clickable prototype",
+          "Figma source files"
+        ]
+      }
+    },
+    "software": [
+      "Figma",
+      "Adobe XD",
+      "Framer"
+    ],
+    "city": "Rawalpindi",
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-26T10:00:00",
+    "images": [
+      "assets/photos/ui-ux-4.jpg"
+    ]
+  }
+]

@@ -1,0 +1,1649 @@
+[
+  {
+    "id": "svc_001",
+    "type": "local",
+    "providerId": "usr_013",
+    "categoryId": "plumbing",
+    "title": "Bathroom Fittings Installation",
+    "description": "Professional bathroom fittings installation by an experienced plumbing expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4000,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 5.0,
+    "reviewsCount": 3,
+    "orders": 102,
+    "status": "active",
+    "createdAt": "2026-06-01T10:24:00",
+    "images": [
+      "assets/photos/plumbing-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_002",
+    "type": "local",
+    "providerId": "usr_013",
+    "categoryId": "maintenance",
+    "title": "Water Seepage Treatment",
+    "description": "Professional water seepage treatment by an experienced home maintenance expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4000,
+    "priceUnit": "per job",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "orders": 139,
+    "status": "active",
+    "createdAt": "2026-06-01T10:24:00",
+    "images": [
+      "assets/photos/maintenance-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_003",
+    "type": "local",
+    "providerId": "usr_014",
+    "categoryId": "electrician",
+    "title": "House Wiring & Rewiring",
+    "description": "Professional house wiring & rewiring by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 3400,
+    "priceUnit": "per visit",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "19:00"
+    },
+    "rating": 5.0,
+    "reviewsCount": 3,
+    "orders": 84,
+    "status": "active",
+    "createdAt": "2026-02-12T10:07:00",
+    "images": [
+      "assets/photos/electrician-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_004",
+    "type": "local",
+    "providerId": "usr_014",
+    "categoryId": "electrician",
+    "title": "Switchboard & Light Fixture Repair",
+    "description": "Professional switchboard & light fixture repair by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 3000,
+    "priceUnit": "starting price",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "19:00"
+    },
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 58,
+    "status": "active",
+    "createdAt": "2026-02-12T10:07:00",
+    "images": [
+      "assets/photos/electrician-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_005",
+    "type": "local",
+    "providerId": "usr_015",
+    "categoryId": "ac-repair",
+    "title": "Split AC General Service",
+    "description": "Professional split ac general service by an experienced ac repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4000,
+    "priceUnit": "starting price",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "G-11",
+      "F-7"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.7,
+    "reviewsCount": 6,
+    "orders": 24,
+    "status": "active",
+    "createdAt": "2026-03-17T04:55:00",
+    "images": [
+      "assets/photos/ac-repair-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_006",
+    "type": "local",
+    "providerId": "usr_015",
+    "categoryId": "ac-repair",
+    "title": "AC Gas Refilling",
+    "description": "Professional ac gas refilling by an experienced ac repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4800,
+    "priceUnit": "per visit",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "G-11",
+      "F-7"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.7,
+    "reviewsCount": 3,
+    "orders": 88,
+    "status": "active",
+    "createdAt": "2026-03-17T04:55:00",
+    "images": [
+      "assets/photos/ac-repair-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_007",
+    "type": "local",
+    "providerId": "usr_016",
+    "categoryId": "cleaning",
+    "title": "Full Home Deep Cleaning",
+    "description": "Professional full home deep cleaning by an experienced home cleaning expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 13300,
+    "priceUnit": "per visit",
+    "city": "Lahore",
+    "serviceArea": [
+      "DHA",
+      "Gulberg",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "rating": 4.5,
+    "reviewsCount": 2,
+    "orders": 31,
+    "status": "active",
+    "createdAt": "2026-07-21T05:26:00",
+    "images": [
+      "assets/photos/cleaning-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_008",
+    "type": "local",
+    "providerId": "usr_016",
+    "categoryId": "cleaning",
+    "title": "Sofa & Carpet Shampooing",
+    "description": "Professional sofa & carpet shampooing by an experienced home cleaning expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 5200,
+    "priceUnit": "per visit",
+    "city": "Lahore",
+    "serviceArea": [
+      "DHA",
+      "Gulberg",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "rating": 5.0,
+    "reviewsCount": 5,
+    "orders": 67,
+    "status": "active",
+    "createdAt": "2026-07-21T05:26:00",
+    "images": [
+      "assets/photos/cleaning-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_009",
+    "type": "local",
+    "providerId": "usr_017",
+    "categoryId": "carpentry",
+    "title": "Furniture Repair & Polish",
+    "description": "Professional furniture repair & polish by an experienced carpentry expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 7600,
+    "priceUnit": "starting price",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Saddar",
+      "Satellite Town",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "rating": 5.0,
+    "reviewsCount": 2,
+    "orders": 85,
+    "status": "active",
+    "createdAt": "2026-07-18T03:54:00",
+    "images": [
+      "assets/photos/carpentry-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_010",
+    "type": "local",
+    "providerId": "usr_017",
+    "categoryId": "carpentry",
+    "title": "Custom Kitchen Cabinets",
+    "description": "Professional custom kitchen cabinets by an experienced carpentry expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 5400,
+    "priceUnit": "per job",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Saddar",
+      "Satellite Town",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "rating": 4.8,
+    "reviewsCount": 5,
+    "orders": 42,
+    "status": "active",
+    "createdAt": "2026-07-18T03:54:00",
+    "images": [
+      "assets/photos/carpentry-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_011",
+    "type": "local",
+    "providerId": "usr_018",
+    "categoryId": "painting",
+    "title": "Texture & Feature Wall Design",
+    "description": "Professional texture & feature wall design by an experienced painting expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 12400,
+    "priceUnit": "per visit",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 3.8,
+    "reviewsCount": 4,
+    "orders": 111,
+    "status": "active",
+    "createdAt": "2026-07-13T03:59:00",
+    "images": [
+      "assets/photos/painting-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_012",
+    "type": "local",
+    "providerId": "usr_018",
+    "categoryId": "painting",
+    "title": "Interior Wall Painting",
+    "description": "Professional interior wall painting by an experienced painting expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 19100,
+    "priceUnit": "per job",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.8,
+    "reviewsCount": 4,
+    "orders": 80,
+    "status": "active",
+    "createdAt": "2026-07-13T03:59:00",
+    "images": [
+      "assets/photos/painting-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_013",
+    "type": "local",
+    "providerId": "usr_019",
+    "categoryId": "appliance",
+    "title": "Refrigerator Repair",
+    "description": "Professional refrigerator repair by an experienced appliance repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 3500,
+    "priceUnit": "per job",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Peoples Colony",
+      "D Ground",
+      "Madina Town"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.8,
+    "reviewsCount": 5,
+    "orders": 105,
+    "status": "active",
+    "createdAt": "2026-06-09T08:27:00",
+    "images": [
+      "assets/photos/appliance-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_014",
+    "type": "local",
+    "providerId": "usr_019",
+    "categoryId": "appliance",
+    "title": "Washing Machine Repair",
+    "description": "Professional washing machine repair by an experienced appliance repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4000,
+    "priceUnit": "per visit",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Peoples Colony",
+      "D Ground",
+      "Madina Town"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.0,
+    "reviewsCount": 3,
+    "orders": 113,
+    "status": "active",
+    "createdAt": "2026-06-09T08:27:00",
+    "images": [
+      "assets/photos/appliance-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_015",
+    "type": "local",
+    "providerId": "usr_020",
+    "categoryId": "maintenance",
+    "title": "Water Seepage Treatment",
+    "description": "Professional water seepage treatment by an experienced home maintenance expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 5700,
+    "priceUnit": "starting price",
+    "city": "Multan",
+    "serviceArea": [
+      "Bosan Road",
+      "Cantt",
+      "Gulgasht"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "orders": 127,
+    "status": "active",
+    "createdAt": "2026-01-31T01:38:00",
+    "images": [
+      "assets/photos/maintenance-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_016",
+    "type": "local",
+    "providerId": "usr_020",
+    "categoryId": "plumbing",
+    "title": "Water Tank Cleaning & Repair",
+    "description": "Professional water tank cleaning & repair by an experienced plumbing expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 1800,
+    "priceUnit": "per job",
+    "city": "Multan",
+    "serviceArea": [
+      "Bosan Road",
+      "Cantt",
+      "Gulgasht"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "rating": 4.8,
+    "reviewsCount": 5,
+    "orders": 43,
+    "status": "active",
+    "createdAt": "2026-01-31T01:38:00",
+    "images": [
+      "assets/photos/plumbing-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_017",
+    "type": "local",
+    "providerId": "usr_021",
+    "categoryId": "pest-control",
+    "title": "Cockroach & Ant Control",
+    "description": "Professional cockroach & ant control by an experienced pest control expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4000,
+    "priceUnit": "per job",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Hayatabad",
+      "Saddar",
+      "University Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 4.2,
+    "reviewsCount": 4,
+    "orders": 81,
+    "status": "active",
+    "createdAt": "2026-02-03T01:01:00",
+    "images": [
+      "assets/photos/pest-control-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_018",
+    "type": "local",
+    "providerId": "usr_021",
+    "categoryId": "pest-control",
+    "title": "Termite Treatment",
+    "description": "Professional termite treatment by an experienced pest control expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 8800,
+    "priceUnit": "starting price",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Hayatabad",
+      "Saddar",
+      "University Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "orders": 53,
+    "status": "active",
+    "createdAt": "2026-02-03T01:01:00",
+    "images": [
+      "assets/photos/pest-control-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_019",
+    "type": "local",
+    "providerId": "usr_022",
+    "categoryId": "cleaning",
+    "title": "Full Home Deep Cleaning",
+    "description": "Professional full home deep cleaning by an experienced home cleaning expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 7600,
+    "priceUnit": "per visit",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "PECHS"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.2,
+    "reviewsCount": 6,
+    "orders": 15,
+    "status": "active",
+    "createdAt": "2026-01-12T05:08:00",
+    "images": [
+      "assets/photos/cleaning-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_020",
+    "type": "local",
+    "providerId": "usr_022",
+    "categoryId": "cleaning",
+    "title": "Kitchen Deep Cleaning",
+    "description": "Professional kitchen deep cleaning by an experienced home cleaning expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 8000,
+    "priceUnit": "per visit",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "PECHS"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "orders": 102,
+    "status": "active",
+    "createdAt": "2026-01-12T05:08:00",
+    "images": [
+      "assets/photos/cleaning-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_021",
+    "type": "local",
+    "providerId": "usr_023",
+    "categoryId": "electrician",
+    "title": "UPS & Inverter Installation",
+    "description": "Professional ups & inverter installation by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4400,
+    "priceUnit": "per visit",
+    "city": "Lahore",
+    "serviceArea": [
+      "Model Town",
+      "Johar Town",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.8,
+    "reviewsCount": 4,
+    "orders": 100,
+    "status": "active",
+    "createdAt": "2026-08-14T03:32:00",
+    "images": [
+      "assets/photos/electrician-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_022",
+    "type": "local",
+    "providerId": "usr_023",
+    "categoryId": "electrician",
+    "title": "House Wiring & Rewiring",
+    "description": "Professional house wiring & rewiring by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4200,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Model Town",
+      "Johar Town",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.0,
+    "reviewsCount": 2,
+    "orders": 113,
+    "status": "active",
+    "createdAt": "2026-08-14T03:32:00",
+    "images": [
+      "assets/photos/electrician-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_023",
+    "type": "local",
+    "providerId": "usr_024",
+    "categoryId": "ac-repair",
+    "title": "AC Installation & Uninstallation",
+    "description": "Professional ac installation & uninstallation by an experienced ac repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 5800,
+    "priceUnit": "starting price",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "Gulshan-e-Iqbal",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 4.0,
+    "reviewsCount": 3,
+    "orders": 14,
+    "status": "active",
+    "createdAt": "2026-04-25T10:18:00",
+    "images": [
+      "assets/photos/ac-repair-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_024",
+    "type": "local",
+    "providerId": "usr_024",
+    "categoryId": "appliance",
+    "title": "Refrigerator Repair",
+    "description": "Professional refrigerator repair by an experienced appliance repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 2300,
+    "priceUnit": "starting price",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "Gulshan-e-Iqbal",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 4.0,
+    "reviewsCount": 5,
+    "orders": 126,
+    "status": "active",
+    "createdAt": "2026-04-25T10:18:00",
+    "images": [
+      "assets/photos/appliance-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_025",
+    "type": "local",
+    "providerId": "usr_025",
+    "categoryId": "gardening",
+    "title": "Lawn Mowing & Trimming",
+    "description": "Professional lawn mowing & trimming by an experienced gardening expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 2600,
+    "priceUnit": "starting price",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "E-11",
+      "F-10"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.0,
+    "reviewsCount": 3,
+    "orders": 72,
+    "status": "active",
+    "createdAt": "2026-04-23T10:14:00",
+    "images": [
+      "assets/photos/gardening-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_026",
+    "type": "local",
+    "providerId": "usr_025",
+    "categoryId": "gardening",
+    "title": "Garden Design & Planting",
+    "description": "Professional garden design & planting by an experienced gardening expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 3600,
+    "priceUnit": "starting price",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "E-11",
+      "F-10"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "orders": 111,
+    "status": "active",
+    "createdAt": "2026-04-23T10:14:00",
+    "images": [
+      "assets/photos/gardening-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_027",
+    "type": "local",
+    "providerId": "usr_026",
+    "categoryId": "painting",
+    "title": "Exterior Weather-Shield Painting",
+    "description": "Professional exterior weather-shield painting by an experienced painting expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 6400,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Gulberg",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 101,
+    "status": "active",
+    "createdAt": "2026-07-19T03:02:00",
+    "images": [
+      "assets/photos/painting-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_028",
+    "type": "local",
+    "providerId": "usr_026",
+    "categoryId": "carpentry",
+    "title": "Door & Lock Fixing",
+    "description": "Professional door & lock fixing by an experienced carpentry expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4900,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Gulberg",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 4.5,
+    "reviewsCount": 4,
+    "orders": 34,
+    "status": "active",
+    "createdAt": "2026-07-19T03:02:00",
+    "images": [
+      "assets/photos/carpentry-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_029",
+    "type": "local",
+    "providerId": "usr_037",
+    "categoryId": "maintenance",
+    "title": "Seasonal Home Maintenance Check",
+    "description": "Professional seasonal home maintenance check by an experienced home maintenance expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 3000,
+    "priceUnit": "per visit",
+    "city": "Islamabad",
+    "serviceArea": [
+      "F-10",
+      "F-7",
+      "Bahria Enclave"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 5.0,
+    "reviewsCount": 2,
+    "orders": 55,
+    "status": "active",
+    "createdAt": "2026-05-14T02:37:00",
+    "images": [
+      "assets/photos/maintenance-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_030",
+    "type": "local",
+    "providerId": "usr_037",
+    "categoryId": "electrician",
+    "title": "House Wiring & Rewiring",
+    "description": "Professional house wiring & rewiring by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 2300,
+    "priceUnit": "per visit",
+    "city": "Islamabad",
+    "serviceArea": [
+      "F-10",
+      "F-7",
+      "Bahria Enclave"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 4.7,
+    "reviewsCount": 3,
+    "orders": 82,
+    "status": "active",
+    "createdAt": "2026-05-14T02:37:00",
+    "images": [
+      "assets/photos/electrician-1.jpg"
+    ]
+  },
+  {
+    "id": "svc_031",
+    "type": "local",
+    "providerId": "usr_038",
+    "categoryId": "electrician",
+    "title": "UPS & Inverter Installation",
+    "description": "Professional ups & inverter installation by an experienced electrician expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 4800,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "DHA",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "pending",
+    "createdAt": "2026-11-27T12:00:00",
+    "images": [
+      "assets/photos/electrician-2.jpg"
+    ]
+  },
+  {
+    "id": "svc_032",
+    "type": "local",
+    "providerId": "usr_040",
+    "categoryId": "painting",
+    "title": "Interior Wall Painting",
+    "description": "Professional interior wall painting by an experienced painting expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 6800,
+    "priceUnit": "per job",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Bahria Town",
+      "Saddar",
+      "Satellite Town"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "pending",
+    "createdAt": "2026-12-01T07:13:00",
+    "images": [
+      "assets/photos/painting-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_033",
+    "type": "local",
+    "providerId": "usr_041",
+    "categoryId": "appliance",
+    "title": "Washing Machine Repair",
+    "description": "Professional washing machine repair by an experienced appliance repair expert. Includes on-site inspection, a clear quote before work begins, quality materials guidance and clean-up after the job. Price shown is the starting rate; final cost depends on the work required.",
+    "price": 1500,
+    "priceUnit": "per visit",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Madina Town",
+      "Peoples Colony",
+      "D Ground"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "1–2 hours",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "21:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "pending",
+    "createdAt": "2026-11-26T11:49:00",
+    "images": [
+      "assets/photos/appliance-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_034",
+    "type": "local",
+    "providerId": "usr_042",
+    "categoryId": "plumbing",
+    "title": "Kitchen Sink & Tap Repair",
+    "description": "Kitchen Sink & Tap Repair by an experienced plumbing professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-02T10:00:00",
+    "images": [
+      "assets/photos/plumbing-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_035",
+    "type": "local",
+    "providerId": "usr_043",
+    "categoryId": "plumbing",
+    "title": "Water Leak Fixing",
+    "description": "Water Leak Fixing by an experienced plumbing professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "starting price",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-03T10:00:00",
+    "images": [
+      "assets/photos/plumbing-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_036",
+    "type": "local",
+    "providerId": "usr_044",
+    "categoryId": "ac-repair",
+    "title": "AC Remote & Thermostat Setup",
+    "description": "AC Remote & Thermostat Setup by an experienced ac repair professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "starting price",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "G-11",
+      "F-7"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-04T10:00:00",
+    "images": [
+      "assets/photos/ac-repair-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_037",
+    "type": "local",
+    "providerId": "usr_045",
+    "categoryId": "carpentry",
+    "title": "Custom Shelves & Cabinets",
+    "description": "Custom Shelves & Cabinets by an experienced carpentry professional. The scope and price are agreed before work begins.",
+    "price": 7600,
+    "priceUnit": "starting price",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Saddar",
+      "Satellite Town",
+      "Bahria Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-05T10:00:00",
+    "images": [
+      "assets/photos/carpentry-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_038",
+    "type": "local",
+    "providerId": "usr_046",
+    "categoryId": "maintenance",
+    "title": "Tap & Fixture Maintenance",
+    "description": "Tap & Fixture Maintenance by an experienced home maintenance professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "per job",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Peoples Colony",
+      "D Ground",
+      "Madina Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-06T10:00:00",
+    "images": [
+      "assets/photos/maintenance-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_039",
+    "type": "local",
+    "providerId": "usr_047",
+    "categoryId": "pest-control",
+    "title": "Cockroach Control Treatment",
+    "description": "Cockroach Control Treatment by an experienced pest control professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "per job",
+    "city": "Multan",
+    "serviceArea": [
+      "Bosan Road",
+      "Cantt",
+      "Gulgasht"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-07T10:00:00",
+    "images": [
+      "assets/photos/pest-control-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_040",
+    "type": "local",
+    "providerId": "usr_048",
+    "categoryId": "pest-control",
+    "title": "Rodent Control Service",
+    "description": "Rodent Control Service by an experienced pest control professional. The scope and price are agreed before work begins.",
+    "price": 4000,
+    "priceUnit": "per job",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Hayatabad",
+      "Saddar",
+      "University Town"
+    ],
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-08-08T10:00:00",
+    "images": [
+      "assets/photos/pest-control-4.jpg"
+    ]
+  },
+  {
+    "id": "svc_041",
+    "type": "local",
+    "providerId": "usr_049",
+    "categoryId": "gardening",
+    "title": "Indoor Plant Care",
+    "description": "Indoor Plant Care by an experienced gardening professional. The scope and price are agreed before work begins.",
+    "price": 2600,
+    "priceUnit": "starting price",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-09-09T10:00:00",
+    "images": [
+      "assets/photos/gardening-3.jpg"
+    ]
+  },
+  {
+    "id": "svc_042",
+    "type": "local",
+    "providerId": "usr_050",
+    "categoryId": "gardening",
+    "title": "Lawn Mowing Service",
+    "description": "Lawn Mowing Service by an experienced gardening professional. The scope and price are agreed before work begins.",
+    "price": 2600,
+    "priceUnit": "starting price",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "rating": 0,
+    "reviewsCount": 0,
+    "orders": 0,
+    "status": "active",
+    "createdAt": "2026-07-10T10:00:00",
+    "images": [
+      "assets/photos/gardening-4.jpg"
+    ]
+  }
+]

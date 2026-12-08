@@ -1,0 +1,3952 @@
+[
+  {
+    "id": "usr_013",
+    "title": "Certified Plumber & Home Repair Expert",
+    "specialization": "local",
+    "localCategories": [
+      "plumbing",
+      "maintenance"
+    ],
+    "digitalCategories": [],
+    "experience": 8,
+    "description": "I'm a certified plumber & home repair expert serving Lahore for 8+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Certified by Google Digital Garage",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "availability": "offline",
+    "responseTime": "~15 min",
+    "completedOrders": 235,
+    "rating": 4.8,
+    "reviewsCount": 8,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_013_l0",
+        "title": "Before & after – Johar Town",
+        "hue": 215,
+        "image": null
+      },
+      {
+        "id": "pf_usr_013_l1",
+        "title": "Completed job – Model Town",
+        "hue": 233,
+        "image": null
+      },
+      {
+        "id": "pf_usr_013_l2",
+        "title": "Recent project – DHA",
+        "hue": 251,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "15138-2302255-9",
+    "address": "House 294, Street 21, Johar Town, Lahore",
+    "submittedAt": "2026-05-31T10:24:00"
+  },
+  {
+    "id": "usr_014",
+    "title": "Licensed Electrician",
+    "specialization": "local",
+    "localCategories": [
+      "electrician"
+    ],
+    "digitalCategories": [],
+    "experience": 10,
+    "description": "I'm a licensed electrician serving Karachi for 10+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Diploma in Graphic Design",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "availability": "available",
+    "responseTime": "within a day",
+    "completedOrders": 216,
+    "rating": 4.7,
+    "reviewsCount": 7,
+    "priceFrom": 3000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "serviceCharges": "Rs 300 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_014_l0",
+        "title": "Before & after – DHA",
+        "hue": 45,
+        "image": null
+      },
+      {
+        "id": "pf_usr_014_l1",
+        "title": "Completed job – PECHS",
+        "hue": 63,
+        "image": null
+      },
+      {
+        "id": "pf_usr_014_l2",
+        "title": "Recent project – Gulshan-e-Iqbal",
+        "hue": 81,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "70515-6963698-3",
+    "address": "House 60, Street 32, DHA, Karachi",
+    "submittedAt": "2026-02-11T10:07:00"
+  },
+  {
+    "id": "usr_015",
+    "title": "HVAC & AC Repair Technician",
+    "specialization": "local",
+    "localCategories": [
+      "ac-repair"
+    ],
+    "digitalCategories": [],
+    "experience": 6,
+    "description": "I'm a hvac & ac repair technician serving Islamabad for 6+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "BS Computer Science",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "G-11",
+      "F-7"
+    ],
+    "availability": "busy",
+    "responseTime": "~1 hour",
+    "completedOrders": 219,
+    "rating": 4.7,
+    "reviewsCount": 9,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "serviceCharges": "Rs 300 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_015_l0",
+        "title": "Before & after – Bahria Enclave",
+        "hue": 195,
+        "image": null
+      },
+      {
+        "id": "pf_usr_015_l1",
+        "title": "Completed job – G-11",
+        "hue": 213,
+        "image": null
+      },
+      {
+        "id": "pf_usr_015_l2",
+        "title": "Recent project – F-7",
+        "hue": 231,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "20876-3956442-3",
+    "address": "House 119, Street 15, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-03-16T04:55:00"
+  },
+  {
+    "id": "usr_016",
+    "title": "Home Cleaning Team Lead",
+    "specialization": "local",
+    "localCategories": [
+      "cleaning"
+    ],
+    "digitalCategories": [],
+    "experience": 5,
+    "description": "I'm a home cleaning team lead serving Lahore for 5+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Diploma in Graphic Design",
+    "city": "Lahore",
+    "serviceArea": [
+      "DHA",
+      "Gulberg",
+      "Bahria Town"
+    ],
+    "availability": "busy",
+    "responseTime": "~2 hours",
+    "completedOrders": 189,
+    "rating": 4.9,
+    "reviewsCount": 7,
+    "priceFrom": 5200,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 300 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_016_l0",
+        "title": "Before & after – DHA",
+        "hue": 165,
+        "image": null
+      },
+      {
+        "id": "pf_usr_016_l1",
+        "title": "Completed job – Gulberg",
+        "hue": 183,
+        "image": null
+      },
+      {
+        "id": "pf_usr_016_l2",
+        "title": "Recent project – Bahria Town",
+        "hue": 201,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "34983-2129905-4",
+    "address": "House 226, Street 11, DHA, Lahore",
+    "submittedAt": "2026-07-20T05:26:00"
+  },
+  {
+    "id": "usr_017",
+    "title": "Master Carpenter",
+    "specialization": "local",
+    "localCategories": [
+      "carpentry"
+    ],
+    "digitalCategories": [],
+    "experience": 12,
+    "description": "I'm a master carpenter serving Rawalpindi for 12+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "NAVTTC certified",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Saddar",
+      "Satellite Town",
+      "Bahria Town"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 97,
+    "rating": 4.9,
+    "reviewsCount": 7,
+    "priceFrom": 5400,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_017_l0",
+        "title": "Before & after – Saddar",
+        "hue": 28,
+        "image": null
+      },
+      {
+        "id": "pf_usr_017_l1",
+        "title": "Completed job – Satellite Town",
+        "hue": 46,
+        "image": null
+      },
+      {
+        "id": "pf_usr_017_l2",
+        "title": "Recent project – Bahria Town",
+        "hue": 64,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "72966-9117398-5",
+    "address": "House 44, Street 10, Saddar, Rawalpindi",
+    "submittedAt": "2026-07-17T03:54:00"
+  },
+  {
+    "id": "usr_018",
+    "title": "Interior & Exterior Painter",
+    "specialization": "local",
+    "localCategories": [
+      "painting"
+    ],
+    "digitalCategories": [],
+    "experience": 9,
+    "description": "I'm a interior & exterior painter serving Karachi for 9+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "Gulshan-e-Iqbal"
+    ],
+    "availability": "offline",
+    "responseTime": "~15 min",
+    "completedOrders": 30,
+    "rating": 4.2,
+    "reviewsCount": 8,
+    "priceFrom": 12400,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_018_l0",
+        "title": "Before & after – Clifton",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_018_l1",
+        "title": "Completed job – DHA",
+        "hue": 348,
+        "image": null
+      },
+      {
+        "id": "pf_usr_018_l2",
+        "title": "Recent project – Gulshan-e-Iqbal",
+        "hue": 366,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "39201-9935417-9",
+    "address": "House 258, Street 22, Clifton, Karachi",
+    "submittedAt": "2026-07-12T03:59:00"
+  },
+  {
+    "id": "usr_019",
+    "title": "Appliance Repair Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "appliance"
+    ],
+    "digitalCategories": [],
+    "experience": 7,
+    "description": "I'm a appliance repair specialist serving Faisalabad for 7+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Peoples Colony",
+      "D Ground",
+      "Madina Town"
+    ],
+    "availability": "available",
+    "responseTime": "within a day",
+    "completedOrders": 243,
+    "rating": 4.5,
+    "reviewsCount": 8,
+    "priceFrom": 3500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "1–2 hours",
+    "serviceCharges": "Rs 300 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_019_l0",
+        "title": "Before & after – Peoples Colony",
+        "hue": 250,
+        "image": null
+      },
+      {
+        "id": "pf_usr_019_l1",
+        "title": "Completed job – D Ground",
+        "hue": 268,
+        "image": null
+      },
+      {
+        "id": "pf_usr_019_l2",
+        "title": "Recent project – Madina Town",
+        "hue": 286,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "38896-2713912-4",
+    "address": "House 241, Street 13, Peoples Colony, Faisalabad",
+    "submittedAt": "2026-06-08T08:27:00"
+  },
+  {
+    "id": "usr_020",
+    "title": "Home Maintenance Handyman",
+    "specialization": "local",
+    "localCategories": [
+      "maintenance",
+      "plumbing"
+    ],
+    "digitalCategories": [],
+    "experience": 11,
+    "description": "I'm a home maintenance handyman serving Multan for 11+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "NAVTTC certified",
+    "city": "Multan",
+    "serviceArea": [
+      "Bosan Road",
+      "Cantt",
+      "Gulgasht"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 172,
+    "rating": 4.5,
+    "reviewsCount": 11,
+    "priceFrom": 1800,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "serviceCharges": "Rs 800 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_020_l0",
+        "title": "Before & after – Bosan Road",
+        "hue": 270,
+        "image": null
+      },
+      {
+        "id": "pf_usr_020_l1",
+        "title": "Completed job – Cantt",
+        "hue": 288,
+        "image": null
+      },
+      {
+        "id": "pf_usr_020_l2",
+        "title": "Recent project – Gulgasht",
+        "hue": 306,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "30821-3852188-3",
+    "address": "House 15, Street 10, Bosan Road, Multan",
+    "submittedAt": "2026-01-30T01:38:00"
+  },
+  {
+    "id": "usr_021",
+    "title": "Pest Control Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "pest-control"
+    ],
+    "digitalCategories": [],
+    "experience": 6,
+    "description": "I'm a pest control specialist serving Peshawar for 6+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Certified by Google Digital Garage",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Hayatabad",
+      "Saddar",
+      "University Town"
+    ],
+    "availability": "busy",
+    "responseTime": "~30 min",
+    "completedOrders": 176,
+    "rating": 4.3,
+    "reviewsCount": 10,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_021_l0",
+        "title": "Before & after – Hayatabad",
+        "hue": 140,
+        "image": null
+      },
+      {
+        "id": "pf_usr_021_l1",
+        "title": "Completed job – Saddar",
+        "hue": 158,
+        "image": null
+      },
+      {
+        "id": "pf_usr_021_l2",
+        "title": "Recent project – University Town",
+        "hue": 176,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "75688-5035581-6",
+    "address": "House 133, Street 35, Hayatabad, Peshawar",
+    "submittedAt": "2026-02-02T01:01:00"
+  },
+  {
+    "id": "usr_022",
+    "title": "Deep Cleaning Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "cleaning"
+    ],
+    "digitalCategories": [],
+    "experience": 4,
+    "description": "I'm a deep cleaning specialist serving Karachi for 4+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "NAVTTC certified",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "PECHS"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 199,
+    "rating": 4.4,
+    "reviewsCount": 11,
+    "priceFrom": 7600,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_022_l0",
+        "title": "Before & after – Clifton",
+        "hue": 165,
+        "image": null
+      },
+      {
+        "id": "pf_usr_022_l1",
+        "title": "Completed job – DHA",
+        "hue": 183,
+        "image": null
+      },
+      {
+        "id": "pf_usr_022_l2",
+        "title": "Recent project – PECHS",
+        "hue": 201,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "99434-9696448-9",
+    "address": "House 285, Street 31, Clifton, Karachi",
+    "submittedAt": "2026-01-11T05:08:00"
+  },
+  {
+    "id": "usr_023",
+    "title": "Electrician & Solar Installer",
+    "specialization": "local",
+    "localCategories": [
+      "electrician"
+    ],
+    "digitalCategories": [],
+    "experience": 9,
+    "description": "I'm a electrician & solar installer serving Lahore for 9+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Certified by Google Digital Garage",
+    "city": "Lahore",
+    "serviceArea": [
+      "Model Town",
+      "Johar Town",
+      "Bahria Town"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 34,
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "priceFrom": 4200,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 800 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_023_l0",
+        "title": "Before & after – Model Town",
+        "hue": 45,
+        "image": null
+      },
+      {
+        "id": "pf_usr_023_l1",
+        "title": "Completed job – Johar Town",
+        "hue": 63,
+        "image": null
+      },
+      {
+        "id": "pf_usr_023_l2",
+        "title": "Recent project – Bahria Town",
+        "hue": 81,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "42460-9778001-5",
+    "address": "House 287, Street 13, Model Town, Lahore",
+    "submittedAt": "2026-08-13T03:32:00"
+  },
+  {
+    "id": "usr_024",
+    "title": "AC & Appliance Technician",
+    "specialization": "local",
+    "localCategories": [
+      "ac-repair",
+      "appliance"
+    ],
+    "digitalCategories": [],
+    "experience": 7,
+    "description": "I'm a ac & appliance technician serving Karachi for 7+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "NAVTTC certified",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "Gulshan-e-Iqbal",
+      "DHA"
+    ],
+    "availability": "offline",
+    "responseTime": "~1 hour",
+    "completedOrders": 82,
+    "rating": 4.0,
+    "reviewsCount": 8,
+    "priceFrom": 2300,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "30–45 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_024_l0",
+        "title": "Before & after – Clifton",
+        "hue": 195,
+        "image": null
+      },
+      {
+        "id": "pf_usr_024_l1",
+        "title": "Completed job – Gulshan-e-Iqbal",
+        "hue": 213,
+        "image": null
+      },
+      {
+        "id": "pf_usr_024_l2",
+        "title": "Recent project – DHA",
+        "hue": 231,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "73866-3731249-4",
+    "address": "House 83, Street 28, Clifton, Karachi",
+    "submittedAt": "2026-04-24T10:18:00"
+  },
+  {
+    "id": "usr_025",
+    "title": "Landscaper & Gardener",
+    "specialization": "local",
+    "localCategories": [
+      "gardening"
+    ],
+    "digitalCategories": [],
+    "experience": 5,
+    "description": "I'm a landscaper & gardener serving Islamabad for 5+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Diploma in Graphic Design",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "E-11",
+      "F-10"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 196,
+    "rating": 4.2,
+    "reviewsCount": 9,
+    "priceFrom": 2600,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "serviceCharges": "Rs 300 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_025_l0",
+        "title": "Before & after – Bahria Enclave",
+        "hue": 120,
+        "image": null
+      },
+      {
+        "id": "pf_usr_025_l1",
+        "title": "Completed job – E-11",
+        "hue": 138,
+        "image": null
+      },
+      {
+        "id": "pf_usr_025_l2",
+        "title": "Recent project – F-10",
+        "hue": 156,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "pending",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "23733-2410314-5",
+    "address": "House 140, Street 3, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-04-22T10:14:00"
+  },
+  {
+    "id": "usr_026",
+    "title": "Painter & Woodwork Expert",
+    "specialization": "local",
+    "localCategories": [
+      "painting",
+      "carpentry"
+    ],
+    "digitalCategories": [],
+    "experience": 8,
+    "description": "I'm a painter & woodwork expert serving Lahore for 8+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Diploma (TEVTA) in relevant trade",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Gulberg",
+      "DHA"
+    ],
+    "availability": "busy",
+    "responseTime": "~30 min",
+    "completedOrders": 51,
+    "rating": 4.5,
+    "reviewsCount": 8,
+    "priceFrom": 4900,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "30–45 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_026_l0",
+        "title": "Before & after – Johar Town",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_026_l1",
+        "title": "Completed job – Gulberg",
+        "hue": 348,
+        "image": null
+      },
+      {
+        "id": "pf_usr_026_l2",
+        "title": "Recent project – DHA",
+        "hue": 366,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "20976-4731386-2",
+    "address": "House 136, Street 8, Johar Town, Lahore",
+    "submittedAt": "2026-07-18T03:02:00"
+  },
+  {
+    "id": "usr_027",
+    "title": "Brand & Graphic Designer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "graphic-design",
+      "logo-design"
+    ],
+    "experience": 6,
+    "description": "I help brands and individuals with graphic designing, logo designing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "BS Computer Science",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Gulberg",
+      "Model Town"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 35,
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "priceFrom": 5000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Graphic Designing",
+      "Logo Designing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_027_d0",
+        "title": "E-commerce campaign",
+        "hue": 300,
+        "image": null
+      },
+      {
+        "id": "pf_usr_027_d1",
+        "title": "Startup brand launch",
+        "hue": 280,
+        "image": null
+      },
+      {
+        "id": "pf_usr_027_d2",
+        "title": "Retail client work",
+        "hue": 350,
+        "image": null
+      },
+      {
+        "id": "pf_usr_027_d3",
+        "title": "Personal showcase piece",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_027_d4",
+        "title": "Client project for a café brand",
+        "hue": 40,
+        "image": null
+      },
+      {
+        "id": "pf_usr_027_d5",
+        "title": "Event coverage highlight",
+        "hue": 20,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "12011-1309269-9",
+    "address": "House 283, Street 13, Johar Town, Lahore",
+    "submittedAt": "2026-07-28T11:27:00"
+  },
+  {
+    "id": "usr_028",
+    "title": "Video Editor & Motion Artist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "video-editing"
+    ],
+    "experience": 5,
+    "description": "I help brands and individuals with video editing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "NAVTTC certified",
+    "city": "Karachi",
+    "serviceArea": [
+      "Gulshan-e-Iqbal",
+      "Clifton",
+      "DHA"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 225,
+    "rating": 4.5,
+    "reviewsCount": 10,
+    "priceFrom": 5000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Video Editing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "After Effects",
+      "DaVinci Resolve",
+      "Premiere Pro"
+    ],
+    "revisionPolicy": "2 free revisions, then Rs 1,000 each",
+    "portfolio": [
+      {
+        "id": "pf_usr_028_d0",
+        "title": "Startup brand launch",
+        "hue": 280,
+        "image": null
+      },
+      {
+        "id": "pf_usr_028_d1",
+        "title": "E-commerce campaign",
+        "hue": 305,
+        "image": null
+      },
+      {
+        "id": "pf_usr_028_d2",
+        "title": "Retail client work",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_028_d3",
+        "title": "Personal showcase piece",
+        "hue": 355,
+        "image": null
+      },
+      {
+        "id": "pf_usr_028_d4",
+        "title": "Event coverage highlight",
+        "hue": 20,
+        "image": null
+      },
+      {
+        "id": "pf_usr_028_d5",
+        "title": "Client project for a café brand",
+        "hue": 45,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "59922-9488313-5",
+    "address": "House 125, Street 19, Gulshan-e-Iqbal, Karachi",
+    "submittedAt": "2026-02-23T01:29:00"
+  },
+  {
+    "id": "usr_029",
+    "title": "SEO Content Writer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "content-writing"
+    ],
+    "experience": 4,
+    "description": "I help brands and individuals with content writing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Diploma (TEVTA) in relevant trade",
+    "city": "Islamabad",
+    "serviceArea": [
+      "F-10",
+      "F-7",
+      "Bahria Enclave"
+    ],
+    "availability": "available",
+    "responseTime": "within a day",
+    "completedOrders": 102,
+    "rating": 4.3,
+    "reviewsCount": 12,
+    "priceFrom": 3500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "21:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Content Writing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_029_d0",
+        "title": "E-commerce campaign",
+        "hue": 160,
+        "image": null
+      },
+      {
+        "id": "pf_usr_029_d1",
+        "title": "Startup brand launch",
+        "hue": 185,
+        "image": null
+      },
+      {
+        "id": "pf_usr_029_d2",
+        "title": "Event coverage highlight",
+        "hue": 210,
+        "image": null
+      },
+      {
+        "id": "pf_usr_029_d3",
+        "title": "Client project for a café brand",
+        "hue": 235,
+        "image": null
+      },
+      {
+        "id": "pf_usr_029_d4",
+        "title": "Personal showcase piece",
+        "hue": 260,
+        "image": null
+      },
+      {
+        "id": "pf_usr_029_d5",
+        "title": "Retail client work",
+        "hue": 285,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "21908-5432015-2",
+    "address": "House 74, Street 26, F-10, Islamabad",
+    "submittedAt": "2026-10-01T07:37:00"
+  },
+  {
+    "id": "usr_030",
+    "title": "Full-Stack Web Developer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "web-dev"
+    ],
+    "experience": 7,
+    "description": "I help brands and individuals with web development. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Certified by Google Digital Garage",
+    "city": "Karachi",
+    "serviceArea": [
+      "Gulshan-e-Iqbal",
+      "North Nazimabad",
+      "DHA"
+    ],
+    "availability": "busy",
+    "responseTime": "within a day",
+    "completedOrders": 77,
+    "rating": 4.5,
+    "reviewsCount": 10,
+    "priceFrom": 16000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "21:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Web Development",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "HTML/CSS",
+      "JavaScript",
+      "VS Code",
+      "WordPress"
+    ],
+    "revisionPolicy": "2 free revisions, then Rs 1,000 each",
+    "portfolio": [
+      {
+        "id": "pf_usr_030_d0",
+        "title": "Startup brand launch",
+        "hue": 230,
+        "image": null
+      },
+      {
+        "id": "pf_usr_030_d1",
+        "title": "Retail client work",
+        "hue": 255,
+        "image": null
+      },
+      {
+        "id": "pf_usr_030_d2",
+        "title": "E-commerce campaign",
+        "hue": 280,
+        "image": null
+      },
+      {
+        "id": "pf_usr_030_d3",
+        "title": "Client project for a café brand",
+        "hue": 305,
+        "image": null
+      },
+      {
+        "id": "pf_usr_030_d4",
+        "title": "Personal showcase piece",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_030_d5",
+        "title": "Event coverage highlight",
+        "hue": 355,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "99508-4857765-2",
+    "address": "House 16, Street 3, Gulshan-e-Iqbal, Karachi",
+    "submittedAt": "2026-06-05T10:23:00"
+  },
+  {
+    "id": "usr_031",
+    "title": "Product & Event Photographer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "photography",
+      "photo-editing"
+    ],
+    "experience": 5,
+    "description": "I help brands and individuals with photography, photo editing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Gulberg",
+      "DHA"
+    ],
+    "availability": "busy",
+    "responseTime": "~1 hour",
+    "completedOrders": 220,
+    "rating": 4.6,
+    "reviewsCount": 11,
+    "priceFrom": 3000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Photography",
+      "Photo Editing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Capture One",
+      "Lightroom",
+      "Photoshop"
+    ],
+    "revisionPolicy": "2 free revisions, then Rs 1,000 each",
+    "portfolio": [
+      {
+        "id": "pf_usr_031_d0",
+        "title": "Client project for a café brand",
+        "hue": 20,
+        "image": null
+      },
+      {
+        "id": "pf_usr_031_d1",
+        "title": "Retail client work",
+        "hue": 215,
+        "image": null
+      },
+      {
+        "id": "pf_usr_031_d2",
+        "title": "Event coverage highlight",
+        "hue": 70,
+        "image": null
+      },
+      {
+        "id": "pf_usr_031_d3",
+        "title": "Startup brand launch",
+        "hue": 265,
+        "image": null
+      },
+      {
+        "id": "pf_usr_031_d4",
+        "title": "Personal showcase piece",
+        "hue": 120,
+        "image": null
+      },
+      {
+        "id": "pf_usr_031_d5",
+        "title": "E-commerce campaign",
+        "hue": 315,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "95187-8723224-8",
+    "address": "House 196, Street 5, Johar Town, Lahore",
+    "submittedAt": "2026-09-07T01:59:00"
+  },
+  {
+    "id": "usr_032",
+    "title": "Performance Marketing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "digital-marketing"
+    ],
+    "experience": 6,
+    "description": "I help brands and individuals with digital marketing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Islamabad",
+    "serviceArea": [
+      "F-7",
+      "E-11",
+      "Bahria Enclave"
+    ],
+    "availability": "busy",
+    "responseTime": "~1 hour",
+    "completedOrders": 112,
+    "rating": 5.0,
+    "reviewsCount": 8,
+    "priceFrom": 12000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "18:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Digital Marketing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Google Analytics",
+      "Meta Ads Manager",
+      "Semrush"
+    ],
+    "revisionPolicy": "2 free revisions, then Rs 1,000 each",
+    "portfolio": [
+      {
+        "id": "pf_usr_032_d0",
+        "title": "Personal showcase piece",
+        "hue": 345,
+        "image": null
+      },
+      {
+        "id": "pf_usr_032_d1",
+        "title": "Startup brand launch",
+        "hue": 10,
+        "image": null
+      },
+      {
+        "id": "pf_usr_032_d2",
+        "title": "Client project for a café brand",
+        "hue": 35,
+        "image": null
+      },
+      {
+        "id": "pf_usr_032_d3",
+        "title": "Retail client work",
+        "hue": 60,
+        "image": null
+      },
+      {
+        "id": "pf_usr_032_d4",
+        "title": "Event coverage highlight",
+        "hue": 85,
+        "image": null
+      },
+      {
+        "id": "pf_usr_032_d5",
+        "title": "E-commerce campaign",
+        "hue": 110,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "36116-6229033-2",
+    "address": "House 243, Street 2, F-7, Islamabad",
+    "submittedAt": "2026-07-19T06:44:00"
+  },
+  {
+    "id": "usr_033",
+    "title": "Ebook Creator & Publisher",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ebook",
+      "content-writing"
+    ],
+    "experience": 3,
+    "description": "I help brands and individuals with ebook creation, content writing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "BS Computer Science",
+    "city": "Multan",
+    "serviceArea": [
+      "Cantt",
+      "Gulgasht",
+      "Bosan Road"
+    ],
+    "availability": "busy",
+    "responseTime": "~2 hours",
+    "completedOrders": 215,
+    "rating": 4.7,
+    "reviewsCount": 11,
+    "priceFrom": 2500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Ebook Creation",
+      "Content Writing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Canva",
+      "Google Docs",
+      "Grammarly",
+      "InDesign",
+      "Kindle Create",
+      "SurferSEO"
+    ],
+    "revisionPolicy": "Unlimited minor revisions for 7 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_033_d0",
+        "title": "E-commerce campaign",
+        "hue": 35,
+        "image": null
+      },
+      {
+        "id": "pf_usr_033_d1",
+        "title": "Retail client work",
+        "hue": 185,
+        "image": null
+      },
+      {
+        "id": "pf_usr_033_d2",
+        "title": "Startup brand launch",
+        "hue": 85,
+        "image": null
+      },
+      {
+        "id": "pf_usr_033_d3",
+        "title": "Client project for a café brand",
+        "hue": 235,
+        "image": null
+      },
+      {
+        "id": "pf_usr_033_d4",
+        "title": "Event coverage highlight",
+        "hue": 135,
+        "image": null
+      },
+      {
+        "id": "pf_usr_033_d5",
+        "title": "Personal showcase piece",
+        "hue": 285,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "99337-8562502-7",
+    "address": "House 155, Street 10, Cantt, Multan",
+    "submittedAt": "2026-03-18T08:02:00"
+  },
+  {
+    "id": "usr_034",
+    "title": "Photo Retoucher",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "photo-editing"
+    ],
+    "experience": 4,
+    "description": "I help brands and individuals with photo editing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Certified by Google Digital Garage",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "DHA",
+      "Gulshan-e-Iqbal"
+    ],
+    "availability": "available",
+    "responseTime": "~2 hours",
+    "completedOrders": 43,
+    "rating": 5.0,
+    "reviewsCount": 10,
+    "priceFrom": 3000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Photo Editing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Lightroom",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_034_d0",
+        "title": "Startup brand launch",
+        "hue": 190,
+        "image": null
+      },
+      {
+        "id": "pf_usr_034_d1",
+        "title": "Event coverage highlight",
+        "hue": 215,
+        "image": null
+      },
+      {
+        "id": "pf_usr_034_d2",
+        "title": "Retail client work",
+        "hue": 240,
+        "image": null
+      },
+      {
+        "id": "pf_usr_034_d3",
+        "title": "Client project for a café brand",
+        "hue": 265,
+        "image": null
+      },
+      {
+        "id": "pf_usr_034_d4",
+        "title": "E-commerce campaign",
+        "hue": 290,
+        "image": null
+      },
+      {
+        "id": "pf_usr_034_d5",
+        "title": "Personal showcase piece",
+        "hue": 315,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "16765-5791961-3",
+    "address": "House 128, Street 18, Clifton, Karachi",
+    "submittedAt": "2026-10-02T06:12:00"
+  },
+  {
+    "id": "usr_035",
+    "title": "UI/UX Designer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ui-ux",
+      "graphic-design"
+    ],
+    "experience": 5,
+    "description": "I help brands and individuals with ui/ux design, graphic designing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "BS Computer Science",
+    "city": "Lahore",
+    "serviceArea": [
+      "Model Town",
+      "Bahria Town",
+      "Johar Town"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 126,
+    "rating": 4.3,
+    "reviewsCount": 6,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "21:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "UI/UX Design",
+      "Graphic Designing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Adobe XD",
+      "Canva",
+      "Figma",
+      "Framer",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "2 free revisions, then Rs 1,000 each",
+    "portfolio": [
+      {
+        "id": "pf_usr_035_d0",
+        "title": "E-commerce campaign",
+        "hue": 265,
+        "image": null
+      },
+      {
+        "id": "pf_usr_035_d1",
+        "title": "Startup brand launch",
+        "hue": 325,
+        "image": null
+      },
+      {
+        "id": "pf_usr_035_d2",
+        "title": "Personal showcase piece",
+        "hue": 315,
+        "image": null
+      },
+      {
+        "id": "pf_usr_035_d3",
+        "title": "Client project for a café brand",
+        "hue": 15,
+        "image": null
+      },
+      {
+        "id": "pf_usr_035_d4",
+        "title": "Retail client work",
+        "hue": 5,
+        "image": null
+      },
+      {
+        "id": "pf_usr_035_d5",
+        "title": "Event coverage highlight",
+        "hue": 65,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "44100-7815060-4",
+    "address": "House 155, Street 31, Model Town, Lahore",
+    "submittedAt": "2026-03-12T03:25:00"
+  },
+  {
+    "id": "usr_036",
+    "title": "Logo & Identity Designer",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "logo-design"
+    ],
+    "experience": 3,
+    "description": "I help brands and individuals with logo designing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Peshawar",
+    "serviceArea": [
+      "University Town",
+      "Saddar",
+      "Hayatabad"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 198,
+    "rating": 4.6,
+    "reviewsCount": 10,
+    "priceFrom": 5000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "09:00",
+      "to": "21:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Logo Designing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Figma",
+      "Illustrator"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_036_d0",
+        "title": "Personal showcase piece",
+        "hue": 255,
+        "image": null
+      },
+      {
+        "id": "pf_usr_036_d1",
+        "title": "E-commerce campaign",
+        "hue": 280,
+        "image": null
+      },
+      {
+        "id": "pf_usr_036_d2",
+        "title": "Retail client work",
+        "hue": 305,
+        "image": null
+      },
+      {
+        "id": "pf_usr_036_d3",
+        "title": "Client project for a café brand",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_036_d4",
+        "title": "Startup brand launch",
+        "hue": 355,
+        "image": null
+      },
+      {
+        "id": "pf_usr_036_d5",
+        "title": "Event coverage highlight",
+        "hue": 20,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "pending",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "12632-7925327-7",
+    "address": "House 212, Street 34, University Town, Peshawar",
+    "submittedAt": "2026-06-18T03:03:00"
+  },
+  {
+    "id": "usr_037",
+    "title": "Home Technician & Real-Estate Photographer",
+    "specialization": "both",
+    "localCategories": [
+      "maintenance",
+      "electrician"
+    ],
+    "digitalCategories": [
+      "photography",
+      "video-editing"
+    ],
+    "experience": 6,
+    "description": "I'm a home technician & real-estate photographer serving Islamabad for 6+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job. I help brands and individuals with photography, video editing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "BS Computer Science",
+    "city": "Islamabad",
+    "serviceArea": [
+      "F-10",
+      "F-7",
+      "Bahria Enclave"
+    ],
+    "availability": "available",
+    "responseTime": "~1 hour",
+    "completedOrders": 212,
+    "rating": 4.6,
+    "reviewsCount": 9,
+    "priceFrom": 2300,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 800 visit/inspection charges",
+    "skills": [
+      "Photography",
+      "Video Editing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "After Effects",
+      "Capture One",
+      "DaVinci Resolve",
+      "Lightroom",
+      "Photoshop",
+      "Premiere Pro"
+    ],
+    "revisionPolicy": "Unlimited minor revisions for 7 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_037_l0",
+        "title": "Before & after – F-10",
+        "hue": 270,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_l1",
+        "title": "Completed job – F-7",
+        "hue": 288,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_l2",
+        "title": "Recent project – Bahria Enclave",
+        "hue": 306,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_d0",
+        "title": "E-commerce campaign",
+        "hue": 20,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_d1",
+        "title": "Personal showcase piece",
+        "hue": 305,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_d2",
+        "title": "Retail client work",
+        "hue": 70,
+        "image": null
+      },
+      {
+        "id": "pf_usr_037_d3",
+        "title": "Startup brand launch",
+        "hue": 355,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "10023-2227050-7",
+    "address": "House 271, Street 30, F-10, Islamabad",
+    "submittedAt": "2026-05-13T02:37:00"
+  },
+  {
+    "id": "usr_038",
+    "title": "Electrician",
+    "specialization": "local",
+    "localCategories": [
+      "electrician"
+    ],
+    "digitalCategories": [],
+    "experience": 3,
+    "description": "I'm a electrician serving Lahore for 3+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "DHA",
+      "Bahria Town"
+    ],
+    "availability": "available",
+    "responseTime": "~2 hours",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4800,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "18:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "45–60 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_038_l0",
+        "title": "Before & after – Johar Town",
+        "hue": 45,
+        "image": null
+      },
+      {
+        "id": "pf_usr_038_l1",
+        "title": "Completed job – DHA",
+        "hue": 63,
+        "image": null
+      },
+      {
+        "id": "pf_usr_038_l2",
+        "title": "Recent project – Bahria Town",
+        "hue": 81,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "pending",
+      "profile": "pending"
+    },
+    "applicationStatus": "pending",
+    "rejectionReason": "",
+    "cnic": "44194-4751100-1",
+    "address": "House 6, Street 35, Johar Town, Lahore",
+    "submittedAt": "2026-11-26T12:00:00"
+  },
+  {
+    "id": "usr_039",
+    "title": "Copywriter",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "content-writing"
+    ],
+    "experience": 2,
+    "description": "I help brands and individuals with content writing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Diploma in Graphic Design",
+    "city": "Karachi",
+    "serviceArea": [
+      "Clifton",
+      "PECHS",
+      "DHA"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Content Writing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Google Docs",
+      "Grammarly",
+      "SurferSEO"
+    ],
+    "revisionPolicy": "Unlimited minor revisions for 7 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_039_d0",
+        "title": "Personal showcase piece",
+        "hue": 160,
+        "image": null
+      },
+      {
+        "id": "pf_usr_039_d1",
+        "title": "Startup brand launch",
+        "hue": 185,
+        "image": null
+      },
+      {
+        "id": "pf_usr_039_d2",
+        "title": "Client project for a café brand",
+        "hue": 210,
+        "image": null
+      },
+      {
+        "id": "pf_usr_039_d3",
+        "title": "Event coverage highlight",
+        "hue": 235,
+        "image": null
+      },
+      {
+        "id": "pf_usr_039_d4",
+        "title": "Retail client work",
+        "hue": 260,
+        "image": null
+      },
+      {
+        "id": "pf_usr_039_d5",
+        "title": "E-commerce campaign",
+        "hue": 285,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "pending",
+      "profile": "pending"
+    },
+    "applicationStatus": "pending",
+    "rejectionReason": "",
+    "cnic": "39725-9270218-1",
+    "address": "House 174, Street 27, Clifton, Karachi",
+    "submittedAt": "2026-11-28T01:07:00"
+  },
+  {
+    "id": "usr_040",
+    "title": "Painter & Designer",
+    "specialization": "both",
+    "localCategories": [
+      "painting"
+    ],
+    "digitalCategories": [
+      "graphic-design"
+    ],
+    "experience": 2,
+    "description": "I'm a painter & designer serving Rawalpindi for 2+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job. I help brands and individuals with graphic designing. Clear communication, on-time delivery and revisions until you're happy.",
+    "qualifications": "Self-taught with industry experience",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Bahria Town",
+      "Saddar",
+      "Satellite Town"
+    ],
+    "availability": "busy",
+    "responseTime": "~1 hour",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 6000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": false,
+    "eta": "45–60 min",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [
+      "Graphic Designing",
+      "Client communication",
+      "Brand strategy"
+    ],
+    "software": [
+      "Canva",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Unlimited minor revisions for 7 days",
+    "portfolio": [
+      {
+        "id": "pf_usr_040_l0",
+        "title": "Before & after – Bahria Town",
+        "hue": 330,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_l1",
+        "title": "Completed job – Saddar",
+        "hue": 348,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_l2",
+        "title": "Recent project – Satellite Town",
+        "hue": 366,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_d0",
+        "title": "E-commerce campaign",
+        "hue": 300,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_d1",
+        "title": "Event coverage highlight",
+        "hue": 325,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_d2",
+        "title": "Personal showcase piece",
+        "hue": 350,
+        "image": null
+      },
+      {
+        "id": "pf_usr_040_d3",
+        "title": "Client project for a café brand",
+        "hue": 15,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "pending",
+      "profile": "pending"
+    },
+    "applicationStatus": "pending",
+    "rejectionReason": "",
+    "cnic": "97201-1946521-3",
+    "address": "House 202, Street 4, Bahria Town, Rawalpindi",
+    "submittedAt": "2026-11-30T07:13:00"
+  },
+  {
+    "id": "usr_041",
+    "title": "Appliance Technician",
+    "specialization": "local",
+    "localCategories": [
+      "appliance"
+    ],
+    "digitalCategories": [],
+    "experience": 1,
+    "description": "I'm a appliance technician serving Faisalabad for 1+ years. I focus on honest diagnosis, quality materials and leaving your home clean after every job.",
+    "qualifications": "NAVTTC certified",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Madina Town",
+      "Peoples Colony",
+      "D Ground"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 1500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "10:00",
+      "to": "21:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "1–2 hours",
+    "serviceCharges": "Rs 800 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [
+      {
+        "id": "pf_usr_041_l0",
+        "title": "Before & after – Madina Town",
+        "hue": 250,
+        "image": null
+      },
+      {
+        "id": "pf_usr_041_l1",
+        "title": "Completed job – Peoples Colony",
+        "hue": 268,
+        "image": null
+      },
+      {
+        "id": "pf_usr_041_l2",
+        "title": "Recent project – D Ground",
+        "hue": 286,
+        "image": null
+      }
+    ],
+    "verification": {
+      "phone": "approved",
+      "identity": "rejected",
+      "profile": "rejected"
+    },
+    "applicationStatus": "rejected",
+    "rejectionReason": "Identity documents were unclear. Please resubmit clear images.",
+    "cnic": "59626-7272726-6",
+    "address": "House 227, Street 11, Madina Town, Faisalabad",
+    "submittedAt": "2026-11-25T11:49:00"
+  },
+  {
+    "id": "usr_042",
+    "title": "Plumbing Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "plumbing"
+    ],
+    "digitalCategories": [],
+    "experience": 3,
+    "description": "I offer plumbing work in Lahore, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000007-2",
+    "address": "House 11, Johar Town, Lahore",
+    "submittedAt": "2026-08-02T10:00:00"
+  },
+  {
+    "id": "usr_043",
+    "title": "Plumbing Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "plumbing"
+    ],
+    "digitalCategories": [],
+    "experience": 4,
+    "description": "I offer plumbing work in Karachi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000014-3",
+    "address": "House 12, DHA, Karachi",
+    "submittedAt": "2026-09-03T10:00:00"
+  },
+  {
+    "id": "usr_044",
+    "title": "AC Repair Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "ac-repair"
+    ],
+    "digitalCategories": [],
+    "experience": 5,
+    "description": "I offer ac repair work in Islamabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Bahria Enclave",
+      "G-11",
+      "F-7"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000021-4",
+    "address": "House 13, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-07-04T10:00:00"
+  },
+  {
+    "id": "usr_045",
+    "title": "Carpentry Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "carpentry"
+    ],
+    "digitalCategories": [],
+    "experience": 6,
+    "description": "I offer carpentry work in Rawalpindi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Saddar",
+      "Satellite Town",
+      "Bahria Town"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 7600,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000028-5",
+    "address": "House 14, Saddar, Rawalpindi",
+    "submittedAt": "2026-08-05T10:00:00"
+  },
+  {
+    "id": "usr_046",
+    "title": "Home Maintenance Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "maintenance"
+    ],
+    "digitalCategories": [],
+    "experience": 7,
+    "description": "I offer home maintenance work in Faisalabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Peoples Colony",
+      "D Ground",
+      "Madina Town"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000035-6",
+    "address": "House 15, Peoples Colony, Faisalabad",
+    "submittedAt": "2026-09-06T10:00:00"
+  },
+  {
+    "id": "usr_047",
+    "title": "Pest Control Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "pest-control"
+    ],
+    "digitalCategories": [],
+    "experience": 8,
+    "description": "I offer pest control work in Multan, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Multan",
+    "serviceArea": [
+      "Bosan Road",
+      "Cantt",
+      "Gulgasht"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000042-7",
+    "address": "House 16, Bosan Road, Multan",
+    "submittedAt": "2026-07-07T10:00:00"
+  },
+  {
+    "id": "usr_048",
+    "title": "Pest Control Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "pest-control"
+    ],
+    "digitalCategories": [],
+    "experience": 2,
+    "description": "I offer pest control work in Peshawar, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Hayatabad",
+      "Saddar",
+      "University Town"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 4000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000049-8",
+    "address": "House 17, Hayatabad, Peshawar",
+    "submittedAt": "2026-08-08T10:00:00"
+  },
+  {
+    "id": "usr_049",
+    "title": "Gardening Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "gardening"
+    ],
+    "digitalCategories": [],
+    "experience": 3,
+    "description": "I offer gardening work in Lahore, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Lahore",
+    "serviceArea": [
+      "Johar Town",
+      "Model Town",
+      "DHA"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 2600,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000056-9",
+    "address": "House 18, Johar Town, Lahore",
+    "submittedAt": "2026-09-09T10:00:00"
+  },
+  {
+    "id": "usr_050",
+    "title": "Gardening Specialist",
+    "specialization": "local",
+    "localCategories": [
+      "gardening"
+    ],
+    "digitalCategories": [],
+    "experience": 4,
+    "description": "I offer gardening work in Karachi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Karachi",
+    "serviceArea": [
+      "DHA",
+      "PECHS",
+      "Gulshan-e-Iqbal"
+    ],
+    "availability": "available",
+    "responseTime": "~15 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 2600,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": true,
+    "emergency": true,
+    "eta": "Same day",
+    "serviceCharges": "Rs 500 visit/inspection charges",
+    "skills": [],
+    "software": [],
+    "revisionPolicy": "",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000063-1",
+    "address": "House 19, DHA, Karachi",
+    "submittedAt": "2026-07-10T10:00:00"
+  },
+  {
+    "id": "usr_051",
+    "title": "Video Editing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "video-editing"
+    ],
+    "experience": 5,
+    "description": "I offer video editing work in Islamabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 5000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Video Editing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000070-2",
+    "address": "House 20, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-08-11T10:00:00"
+  },
+  {
+    "id": "usr_052",
+    "title": "Photography Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "photography"
+    ],
+    "experience": 6,
+    "description": "I offer photography work in Rawalpindi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 14500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Photography"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000077-3",
+    "address": "House 21, Saddar, Rawalpindi",
+    "submittedAt": "2026-09-12T10:00:00"
+  },
+  {
+    "id": "usr_053",
+    "title": "Photography Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "photography"
+    ],
+    "experience": 7,
+    "description": "I offer photography work in Faisalabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 14500,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Photography"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000084-4",
+    "address": "House 22, Peoples Colony, Faisalabad",
+    "submittedAt": "2026-07-13T10:00:00"
+  },
+  {
+    "id": "usr_054",
+    "title": "Photo Editing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "photo-editing"
+    ],
+    "experience": 8,
+    "description": "I offer photo editing work in Multan, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Multan",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 3000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Photo Editing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000091-5",
+    "address": "House 23, Bosan Road, Multan",
+    "submittedAt": "2026-08-14T10:00:00"
+  },
+  {
+    "id": "usr_055",
+    "title": "Graphic Designing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "graphic-design"
+    ],
+    "experience": 2,
+    "description": "I offer graphic designing work in Peshawar, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 6000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Graphic Designing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000098-6",
+    "address": "House 24, Hayatabad, Peshawar",
+    "submittedAt": "2026-09-15T10:00:00"
+  },
+  {
+    "id": "usr_056",
+    "title": "Logo Designing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "logo-design"
+    ],
+    "experience": 3,
+    "description": "I offer logo designing work in Lahore, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Lahore",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 5000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Logo Designing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000105-7",
+    "address": "House 25, Johar Town, Lahore",
+    "submittedAt": "2026-07-16T10:00:00"
+  },
+  {
+    "id": "usr_057",
+    "title": "Ebook Creation Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ebook"
+    ],
+    "experience": 4,
+    "description": "I offer ebook creation work in Karachi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Karachi",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 11000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Ebook Creation"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000112-8",
+    "address": "House 26, DHA, Karachi",
+    "submittedAt": "2026-08-17T10:00:00"
+  },
+  {
+    "id": "usr_058",
+    "title": "Ebook Creation Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ebook"
+    ],
+    "experience": 5,
+    "description": "I offer ebook creation work in Islamabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 11000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Ebook Creation"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000119-9",
+    "address": "House 27, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-09-18T10:00:00"
+  },
+  {
+    "id": "usr_059",
+    "title": "Ebook Creation Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ebook"
+    ],
+    "experience": 6,
+    "description": "I offer ebook creation work in Rawalpindi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 11000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Ebook Creation"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000126-1",
+    "address": "House 28, Saddar, Rawalpindi",
+    "submittedAt": "2026-07-19T10:00:00"
+  },
+  {
+    "id": "usr_060",
+    "title": "Web Development Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "web-dev"
+    ],
+    "experience": 7,
+    "description": "I offer web development work in Faisalabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Faisalabad",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 16000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Web Development"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000133-2",
+    "address": "House 29, Peoples Colony, Faisalabad",
+    "submittedAt": "2026-08-20T10:00:00"
+  },
+  {
+    "id": "usr_061",
+    "title": "Web Development Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "web-dev"
+    ],
+    "experience": 8,
+    "description": "I offer web development work in Multan, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Multan",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 16000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Web Development"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000140-3",
+    "address": "House 30, Bosan Road, Multan",
+    "submittedAt": "2026-09-21T10:00:00"
+  },
+  {
+    "id": "usr_062",
+    "title": "Digital Marketing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "digital-marketing"
+    ],
+    "experience": 2,
+    "description": "I offer digital marketing work in Peshawar, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Peshawar",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 12000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Digital Marketing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000147-4",
+    "address": "House 31, Hayatabad, Peshawar",
+    "submittedAt": "2026-07-22T10:00:00"
+  },
+  {
+    "id": "usr_063",
+    "title": "Digital Marketing Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "digital-marketing"
+    ],
+    "experience": 3,
+    "description": "I offer digital marketing work in Lahore, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Lahore",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 12000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "Digital Marketing"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000154-5",
+    "address": "House 32, Johar Town, Lahore",
+    "submittedAt": "2026-08-23T10:00:00"
+  },
+  {
+    "id": "usr_064",
+    "title": "UI/UX Design Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ui-ux"
+    ],
+    "experience": 4,
+    "description": "I offer ui/ux design work in Karachi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Karachi",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 18000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "UI/UX Design"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000161-6",
+    "address": "House 33, DHA, Karachi",
+    "submittedAt": "2026-09-24T10:00:00"
+  },
+  {
+    "id": "usr_065",
+    "title": "UI/UX Design Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ui-ux"
+    ],
+    "experience": 5,
+    "description": "I offer ui/ux design work in Islamabad, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Islamabad",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 18000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "UI/UX Design"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000168-7",
+    "address": "House 34, Bahria Enclave, Islamabad",
+    "submittedAt": "2026-07-25T10:00:00"
+  },
+  {
+    "id": "usr_066",
+    "title": "UI/UX Design Specialist",
+    "specialization": "digital",
+    "localCategories": [],
+    "digitalCategories": [
+      "ui-ux"
+    ],
+    "experience": 6,
+    "description": "I offer ui/ux design work in Rawalpindi, with clear pricing and on-time delivery.",
+    "qualifications": "",
+    "city": "Rawalpindi",
+    "serviceArea": [
+      "Online / Remote"
+    ],
+    "availability": "available",
+    "responseTime": "~30 min",
+    "completedOrders": 0,
+    "rating": 0,
+    "reviewsCount": 0,
+    "priceFrom": 18000,
+    "workingDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "workingHours": {
+      "from": "08:00",
+      "to": "19:00"
+    },
+    "homeVisit": false,
+    "emergency": false,
+    "eta": "",
+    "serviceCharges": "",
+    "skills": [
+      "UI/UX Design"
+    ],
+    "software": [
+      "Canva",
+      "Figma",
+      "Illustrator",
+      "InDesign",
+      "Photoshop"
+    ],
+    "revisionPolicy": "Up to 3 free revisions within 14 days",
+    "portfolio": [],
+    "verification": {
+      "phone": "approved",
+      "identity": "approved",
+      "profile": "approved"
+    },
+    "applicationStatus": "approved",
+    "rejectionReason": "",
+    "cnic": "35202-1000175-8",
+    "address": "House 35, Saddar, Rawalpindi",
+    "submittedAt": "2026-08-26T10:00:00"
+  }
+]

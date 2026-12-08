@@ -1,0 +1,412 @@
+[
+  {
+    "id": "cnv_001",
+    "participants": [
+      "usr_001",
+      "usr_013"
+    ],
+    "messages": [
+      {
+        "id": "cnv_001_m0",
+        "from": "usr_001",
+        "text": "Hi Bilal, the kitchen sink is leaking again under the cabinet.",
+        "at": "2026-12-01T12:00:00"
+      },
+      {
+        "id": "cnv_001_m1",
+        "from": "usr_013",
+        "text": "Assalam o Alaikum! I can come on Thursday. Is the leak from the pipe joint or the tap?",
+        "at": "2026-12-01T12:07:00"
+      },
+      {
+        "id": "cnv_001_m2",
+        "from": "usr_001",
+        "text": "I think it is the pipe joint.",
+        "at": "2026-12-01T12:14:00"
+      },
+      {
+        "id": "cnv_001_m3",
+        "from": "usr_013",
+        "text": "Great, I'll bring a replacement fitting. See you on Thursday InshaAllah.",
+        "at": "2026-12-01T12:21:00"
+      }
+    ],
+    "updatedAt": "2026-12-01T12:21:00",
+    "unread": {
+      "usr_001": 1,
+      "usr_013": 0
+    }
+  },
+  {
+    "id": "cnv_002",
+    "participants": [
+      "usr_001",
+      "usr_027"
+    ],
+    "messages": [
+      {
+        "id": "cnv_002_m0",
+        "from": "usr_001",
+        "text": "Loved the logo concepts! Can we try the second one in a darker navy?",
+        "at": "2026-11-06T12:00:00"
+      },
+      {
+        "id": "cnv_002_m1",
+        "from": "usr_027",
+        "text": "Of course! I will share the revised version by tomorrow.",
+        "at": "2026-11-06T12:07:00"
+      },
+      {
+        "id": "cnv_002_m2",
+        "from": "usr_027",
+        "text": "Revised files are uploaded. Let me know your thoughts!",
+        "at": "2026-11-06T12:14:00"
+      }
+    ],
+    "updatedAt": "2026-11-06T12:14:00",
+    "unread": {
+      "usr_001": 1,
+      "usr_027": 0
+    }
+  },
+  {
+    "id": "cnv_003",
+    "participants": [
+      "usr_004",
+      "usr_013"
+    ],
+    "messages": [
+      {
+        "id": "cnv_003_m0",
+        "from": "usr_004",
+        "text": "Do you also fix water motors?",
+        "at": "2026-11-27T12:00:00"
+      },
+      {
+        "id": "cnv_003_m1",
+        "from": "usr_013",
+        "text": "Yes, motor repair and replacement both.",
+        "at": "2026-11-27T12:07:00"
+      }
+    ],
+    "updatedAt": "2026-11-27T12:07:00",
+    "unread": {
+      "usr_004": 1,
+      "usr_013": 0
+    }
+  },
+  {
+    "id": "cnv_004",
+    "participants": [
+      "usr_003",
+      "usr_027"
+    ],
+    "messages": [
+      {
+        "id": "cnv_004_m0",
+        "from": "usr_003",
+        "text": "Can you deliver the brand kit by Friday?",
+        "at": "2026-11-25T12:00:00"
+      },
+      {
+        "id": "cnv_004_m1",
+        "from": "usr_027",
+        "text": "Yes, Standard package will be ready by Friday.",
+        "at": "2026-11-25T12:07:00"
+      }
+    ],
+    "updatedAt": "2026-11-25T12:07:00",
+    "unread": {
+      "usr_003": 1,
+      "usr_027": 0
+    }
+  },
+  {
+    "id": "cnv_101",
+    "participants": [
+      "usr_002",
+      "usr_013"
+    ],
+    "messages": [
+      {
+        "id": "cnv_101_m0",
+        "from": "usr_002",
+        "text": "Is bathroom fitting possible this Sunday?",
+        "at": "2026-11-30T10:00:00"
+      },
+      {
+        "id": "cnv_101_m1",
+        "from": "usr_013",
+        "text": "Yes, Sunday morning is free. Please share your address.",
+        "at": "2026-11-30T11:00:00"
+      },
+      {
+        "id": "cnv_101_m2",
+        "from": "usr_002",
+        "text": "Thank you, I will send it.",
+        "at": "2026-11-30T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-30T12:00:00",
+    "unread": {
+      "usr_002": 0,
+      "usr_013": 1
+    }
+  },
+  {
+    "id": "cnv_102",
+    "participants": [
+      "usr_003",
+      "usr_013"
+    ],
+    "messages": [
+      {
+        "id": "cnv_102_m0",
+        "from": "usr_003",
+        "text": "The tap you fixed is working well now.",
+        "at": "2026-11-29T10:00:00"
+      },
+      {
+        "id": "cnv_102_m1",
+        "from": "usr_013",
+        "text": "Good to hear. Contact me any time.",
+        "at": "2026-11-29T11:00:00"
+      },
+      {
+        "id": "cnv_102_m2",
+        "from": "usr_003",
+        "text": "Sure, I will recommend you.",
+        "at": "2026-11-29T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-29T12:00:00",
+    "unread": {
+      "usr_003": 0,
+      "usr_013": 0
+    }
+  },
+  {
+    "id": "cnv_103",
+    "participants": [
+      "usr_005",
+      "usr_013"
+    ],
+    "messages": [
+      {
+        "id": "cnv_103_m0",
+        "from": "usr_005",
+        "text": "What are your visit charges?",
+        "at": "2026-11-28T10:00:00"
+      },
+      {
+        "id": "cnv_103_m1",
+        "from": "usr_013",
+        "text": "The visit charge is adjusted in the final bill.",
+        "at": "2026-11-28T11:00:00"
+      },
+      {
+        "id": "cnv_103_m2",
+        "from": "usr_005",
+        "text": "Okay, please come tomorrow.",
+        "at": "2026-11-28T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-28T12:00:00",
+    "unread": {
+      "usr_005": 0,
+      "usr_013": 0
+    }
+  },
+  {
+    "id": "cnv_104",
+    "participants": [
+      "usr_002",
+      "usr_027"
+    ],
+    "messages": [
+      {
+        "id": "cnv_104_m0",
+        "from": "usr_002",
+        "text": "Can you share a few logo samples?",
+        "at": "2026-11-30T10:00:00"
+      },
+      {
+        "id": "cnv_104_m1",
+        "from": "usr_027",
+        "text": "Sure, my portfolio has recent cafe and brand logos.",
+        "at": "2026-11-30T11:00:00"
+      },
+      {
+        "id": "cnv_104_m2",
+        "from": "usr_002",
+        "text": "The second style looks great.",
+        "at": "2026-11-30T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-30T12:00:00",
+    "unread": {
+      "usr_002": 0,
+      "usr_027": 1
+    }
+  },
+  {
+    "id": "cnv_105",
+    "participants": [
+      "usr_004",
+      "usr_027"
+    ],
+    "messages": [
+      {
+        "id": "cnv_105_m0",
+        "from": "usr_004",
+        "text": "How many revisions are in the Standard package?",
+        "at": "2026-11-29T10:00:00"
+      },
+      {
+        "id": "cnv_105_m1",
+        "from": "usr_027",
+        "text": "The package page lists revisions. I can adjust small changes quickly.",
+        "at": "2026-11-29T11:00:00"
+      },
+      {
+        "id": "cnv_105_m2",
+        "from": "usr_004",
+        "text": "Perfect, I will place the order.",
+        "at": "2026-11-29T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-29T12:00:00",
+    "unread": {
+      "usr_004": 0,
+      "usr_027": 0
+    }
+  },
+  {
+    "id": "cnv_106",
+    "participants": [
+      "usr_005",
+      "usr_027"
+    ],
+    "messages": [
+      {
+        "id": "cnv_106_m0",
+        "from": "usr_005",
+        "text": "Can you deliver the files before Friday?",
+        "at": "2026-11-28T10:00:00"
+      },
+      {
+        "id": "cnv_106_m1",
+        "from": "usr_027",
+        "text": "Yes, I will send the first draft by Wednesday.",
+        "at": "2026-11-28T11:00:00"
+      },
+      {
+        "id": "cnv_106_m2",
+        "from": "usr_005",
+        "text": "Great, waiting for it.",
+        "at": "2026-11-28T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-28T12:00:00",
+    "unread": {
+      "usr_005": 0,
+      "usr_027": 0
+    }
+  },
+  {
+    "id": "cnv_107",
+    "participants": [
+      "usr_002",
+      "usr_037"
+    ],
+    "messages": [
+      {
+        "id": "cnv_107_m0",
+        "from": "usr_002",
+        "text": "Are you available for an event shoot next week?",
+        "at": "2026-11-30T10:00:00"
+      },
+      {
+        "id": "cnv_107_m1",
+        "from": "usr_037",
+        "text": "Yes, please share the date and venue.",
+        "at": "2026-11-30T11:00:00"
+      },
+      {
+        "id": "cnv_107_m2",
+        "from": "usr_002",
+        "text": "Saturday evening in F-7.",
+        "at": "2026-11-30T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-30T12:00:00",
+    "unread": {
+      "usr_002": 0,
+      "usr_037": 1
+    }
+  },
+  {
+    "id": "cnv_108",
+    "participants": [
+      "usr_003",
+      "usr_037"
+    ],
+    "messages": [
+      {
+        "id": "cnv_108_m0",
+        "from": "usr_003",
+        "text": "Can you check the wiring in my kitchen?",
+        "at": "2026-11-29T10:00:00"
+      },
+      {
+        "id": "cnv_108_m1",
+        "from": "usr_037",
+        "text": "I can visit tomorrow after 4 pm.",
+        "at": "2026-11-29T11:00:00"
+      },
+      {
+        "id": "cnv_108_m2",
+        "from": "usr_003",
+        "text": "4:30 pm works for me.",
+        "at": "2026-11-29T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-29T12:00:00",
+    "unread": {
+      "usr_003": 0,
+      "usr_037": 0
+    }
+  },
+  {
+    "id": "cnv_109",
+    "participants": [
+      "usr_004",
+      "usr_037"
+    ],
+    "messages": [
+      {
+        "id": "cnv_109_m0",
+        "from": "usr_004",
+        "text": "How long does wedding video editing take?",
+        "at": "2026-11-28T10:00:00"
+      },
+      {
+        "id": "cnv_109_m1",
+        "from": "usr_037",
+        "text": "Usually the delivery time shown in the package.",
+        "at": "2026-11-28T11:00:00"
+      },
+      {
+        "id": "cnv_109_m2",
+        "from": "usr_004",
+        "text": "Alright, I will book it.",
+        "at": "2026-11-28T12:00:00"
+      }
+    ],
+    "updatedAt": "2026-11-28T12:00:00",
+    "unread": {
+      "usr_004": 0,
+      "usr_037": 0
+    }
+  }
+]

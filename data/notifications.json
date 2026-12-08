@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ntf_001",
+    "userId": "usr_001",
+    "title": "Booking confirmed",
+    "message": "Bilal Ahmed confirmed your booking for Water Seepage Treatment.",
+    "type": "booking",
+    "link": "dashboards/customer-dashboard.html#bookings",
+    "read": false,
+    "createdAt": "2026-12-01T06:00:00"
+  },
+  {
+    "id": "ntf_002",
+    "userId": "usr_001",
+    "title": "New message",
+    "message": "Bilal Ahmed sent you a message.",
+    "type": "message",
+    "link": "dashboards/customer-dashboard.html#messages",
+    "read": false,
+    "createdAt": "2026-12-01T09:00:00"
+  },
+  {
+    "id": "ntf_003",
+    "userId": "usr_001",
+    "title": "Order in progress",
+    "message": "Omar Siddiqui started working on your order.",
+    "type": "order",
+    "link": "dashboards/customer-dashboard.html#orders",
+    "read": false,
+    "createdAt": "2026-11-29T08:00:00"
+  },
+  {
+    "id": "ntf_004",
+    "userId": "usr_001",
+    "title": "Leave a review",
+    "message": "How was your Home Cleaning experience? Share a review.",
+    "type": "review",
+    "link": "dashboards/customer-dashboard.html#reviews",
+    "read": true,
+    "createdAt": "2026-11-26T04:00:00"
+  },
+  {
+    "id": "ntf_005",
+    "userId": "usr_001",
+    "title": "Welcome to ServiceHub",
+    "message": "Explore local services and digital experts in one place.",
+    "type": "system",
+    "link": "index.html",
+    "read": true,
+    "createdAt": "2026-05-15T11:00:00"
+  },
+  {
+    "id": "ntf_006",
+    "userId": "usr_013",
+    "title": "New booking request",
+    "message": "You have a new request waiting for confirmation.",
+    "type": "booking",
+    "link": "dashboards/provider-dashboard.html#orders",
+    "read": false,
+    "createdAt": "2026-12-01T07:00:00"
+  },
+  {
+    "id": "ntf_007",
+    "userId": "usr_013",
+    "title": "New 5-star review",
+    "message": "A customer left you a 5-star review.",
+    "type": "review",
+    "link": "dashboards/provider-dashboard.html#reviews",
+    "read": false,
+    "createdAt": "2026-11-28T06:00:00"
+  },
+  {
+    "id": "ntf_008",
+    "userId": "usr_013",
+    "title": "Payout processed",
+    "message": "Your weekly earnings summary is ready.",
+    "type": "earning",
+    "link": "dashboards/provider-dashboard.html#earnings",
+    "read": true,
+    "createdAt": "2026-11-24T05:00:00"
+  },
+  {
+    "id": "ntf_009",
+    "userId": "usr_027",
+    "title": "New booking request",
+    "message": "You have a new request waiting for confirmation.",
+    "type": "booking",
+    "link": "dashboards/provider-dashboard.html#orders",
+    "read": false,
+    "createdAt": "2026-12-01T07:00:00"
+  },
+  {
+    "id": "ntf_010",
+    "userId": "usr_027",
+    "title": "New 5-star review",
+    "message": "A customer left you a 5-star review.",
+    "type": "review",
+    "link": "dashboards/provider-dashboard.html#reviews",
+    "read": false,
+    "createdAt": "2026-11-28T04:00:00"
+  },
+  {
+    "id": "ntf_011",
+    "userId": "usr_027",
+    "title": "Payout processed",
+    "message": "Your weekly earnings summary is ready.",
+    "type": "earning",
+    "link": "dashboards/provider-dashboard.html#earnings",
+    "read": true,
+    "createdAt": "2026-11-24T05:00:00"
+  },
+  {
+    "id": "ntf_012",
+    "userId": "usr_037",
+    "title": "New booking request",
+    "message": "You have a new request waiting for confirmation.",
+    "type": "booking",
+    "link": "dashboards/provider-dashboard.html#orders",
+    "read": false,
+    "createdAt": "2026-12-01T04:00:00"
+  },
+  {
+    "id": "ntf_013",
+    "userId": "usr_037",
+    "title": "New 5-star review",
+    "message": "A customer left you a 5-star review.",
+    "type": "review",
+    "link": "dashboards/provider-dashboard.html#reviews",
+    "read": false,
+    "createdAt": "2026-11-28T12:00:00"
+  },
+  {
+    "id": "ntf_014",
+    "userId": "usr_037",
+    "title": "Payout processed",
+    "message": "Your weekly earnings summary is ready.",
+    "type": "earning",
+    "link": "dashboards/provider-dashboard.html#earnings",
+    "read": true,
+    "createdAt": "2026-11-24T09:00:00"
+  },
+  {
+    "id": "ntf_015",
+    "userId": "usr_013",
+    "title": "New message",
+    "message": "Ahmed Khan sent you a message.",
+    "type": "message",
+    "link": "dashboards/provider-dashboard.html#messages",
+    "read": false,
+    "createdAt": "2026-12-01T06:00:00"
+  },
+  {
+    "id": "ntf_016",
+    "userId": "usr_000",
+    "title": "New provider applications",
+    "message": "3 provider applications are waiting for review.",
+    "type": "verification",
+    "link": "dashboards/admin-dashboard.html#verification",
+    "read": false,
+    "createdAt": "2026-11-30T04:00:00"
+  },
+  {
+    "id": "ntf_017",
+    "userId": "usr_000",
+    "title": "New report submitted",
+    "message": "A customer reported a provider for late arrival.",
+    "type": "report",
+    "link": "dashboards/admin-dashboard.html#reports",
+    "read": false,
+    "createdAt": "2026-11-29T10:00:00"
+  },
+  {
+    "id": "ntf_018",
+    "userId": "usr_000",
+    "title": "Weekly statistics ready",
+    "message": "Platform statistics for last week are available.",
+    "type": "system",
+    "link": "dashboards/admin-dashboard.html#statistics",
+    "read": true,
+    "createdAt": "2026-11-25T05:00:00"
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "rpt_001",
+    "reporterId": "usr_002",
+    "targetId": "usr_018",
+    "reason": "Late arrival",
+    "details": "Arrived 2 hours late without informing.",
+    "status": "open",
+    "createdAt": "2026-11-29T12:00:00",
+    "response": "I was stuck in traffic after a previous job ran over. I called the customer but could not connect. I will be on time from now on.",
+    "respondedAt": "2026-11-30T10:20:00"
+  },
+  {
+    "id": "rpt_002",
+    "reporterId": "usr_007",
+    "targetId": "usr_041",
+    "reason": "Misleading profile",
+    "details": "Profile claims do not match.",
+    "status": "resolved",
+    "createdAt": "2026-11-11T12:00:00"
+  },
+  {
+    "id": "rpt_003",
+    "reporterId": "usr_007",
+    "targetId": "usr_034",
+    "reason": "Poor quality work",
+    "details": "Edited photos looked over-processed and revisions were slow.",
+    "status": "open",
+    "createdAt": "2026-11-26T12:00:00"
+  },
+  {
+    "id": "rpt_101",
+    "reporterId": "usr_002",
+    "targetId": "usr_013",
+    "reason": "Late arrival",
+    "details": "Reached much later than the agreed time.",
+    "status": "open",
+    "createdAt": "2026-11-29T12:00:00"
+  },
+  {
+    "id": "rpt_102",
+    "reporterId": "usr_003",
+    "targetId": "usr_013",
+    "reason": "Overcharging",
+    "details": "Asked for more than the listed price.",
+    "status": "resolved",
+    "createdAt": "2026-11-14T12:00:00",
+    "response": "The work was completed and the customer signed it off on site. I have shared photos of the finished job.",
+    "respondedAt": "2026-11-25T15:05:00"
+  },
+  {
+    "id": "rpt_103",
+    "reporterId": "usr_004",
+    "targetId": "usr_013",
+    "reason": "Incomplete work",
+    "details": "The leak started again after two days.",
+    "status": "open",
+    "createdAt": "2026-11-23T12:00:00"
+  },
+  {
+    "id": "rpt_104",
+    "reporterId": "usr_002",
+    "targetId": "usr_027",
+    "reason": "Delayed delivery",
+    "details": "Final files arrived after the due date.",
+    "status": "open",
+    "createdAt": "2026-11-29T12:00:00",
+    "response": "The schedule changed because the customer moved the slot. I can redo the check at no extra charge.",
+    "respondedAt": "2026-12-02T09:40:00"
+  },
+  {
+    "id": "rpt_105",
+    "reporterId": "usr_003",
+    "targetId": "usr_027",
+    "reason": "Poor communication",
+    "details": "Did not reply for two days.",
+    "status": "resolved",
+    "createdAt": "2026-11-14T12:00:00"
+  },
+  {
+    "id": "rpt_106",
+    "reporterId": "usr_004",
+    "targetId": "usr_027",
+    "reason": "Work not as described",
+    "details": "The design did not match the brief.",
+    "status": "dismissed",
+    "createdAt": "2026-11-23T12:00:00"
+  },
+  {
+    "id": "rpt_107",
+    "reporterId": "usr_002",
+    "targetId": "usr_037",
+    "reason": "Late arrival",
+    "details": "Came late for the home visit.",
+    "status": "resolved",
+    "createdAt": "2026-11-29T12:00:00",
+    "response": "Sorry for the delay. The final files were delivered with the revisions the customer asked for.",
+    "respondedAt": "2026-11-27T18:30:00"
+  },
+  {
+    "id": "rpt_108",
+    "reporterId": "usr_003",
+    "targetId": "usr_037",
+    "reason": "Delayed delivery",
+    "details": "Edited video was delivered late.",
+    "status": "open",
+    "createdAt": "2026-11-14T12:00:00"
+  },
+  {
+    "id": "rpt_109",
+    "reporterId": "usr_004",
+    "targetId": "usr_037",
+    "reason": "Overcharging",
+    "details": "Extra charges were not explained.",
+    "status": "open",
+    "createdAt": "2026-11-23T12:00:00"
+  }
+]
